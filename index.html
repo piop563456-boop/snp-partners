@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SNP Partners 정책 파트너</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@500;700;800;900&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+/* VOICE occasion: a business website for phone shop owners, confident and plain
+   IDEA the price board a phone shop keeps by the counter, in SNP navy and gold
+   PICTURE a live rate board in the hero, the full rate table below it
+   COLOUR SNP navy #1C3A57 field, gold #C9A44C accent, cream ground
+   TYPE Gothic A1 900 headings + Noto Sans KR text
+   LAYOUT laptop: title left, rate board right on a navy band; phone: stacked */
+:root{color-scheme:light dark;--bg:light-dark(#FFFDF8,#16110E);--ink:light-dark(#1E1915,#F6EEE6);--soft:light-dark(#5E554D,#BFB2A6);--card:light-dark(#FFFFFF,#211914);--line:light-dark(#EADFD3,#3A2C23);--or:#C9A44C;--ord:light-dark(#7E5F16,#E2C47A);--hi:light-dark(#F5EBD2,#3A3222);--navy:#1C3A57;--cream:#FFFDF8}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;word-break:keep-all;background:var(--bg);color:var(--ink);font:16px/1.6 'Noto Sans KR',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Gothic A1','Noto Sans KR',sans-serif;line-height:1.15;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,3.6vw,40px);font-weight:900}
+.band{padding:clamp(40px,5vw,80px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--soft);font-size:17px;max-width:62ch;margin:12px 0 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:12px;font-weight:700;text-decoration:none;border:2px solid transparent;cursor:pointer;font-size:16px;font-family:inherit}
+.btn:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--ord);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font:900 20px 'Gothic A1',sans-serif}
+.logo img{height:46px;width:auto;display:block;background:light-dark(transparent,#FFFDF8);border-radius:8px;padding:light-dark(0,4px 8px)}
+.nav{display:flex;gap:4px 18px;flex-wrap:wrap;margin-left:auto;align-items:center}
+.nav a{color:var(--soft);text-decoration:none;font-weight:500;font-size:15px;padding:8px 0}
+.nav a:hover{color:var(--ink)}
+.nav .btn{background:var(--navy);color:#FFFDF8;min-height:40px;padding:0 16px;font-size:15px}
+@media(max-width:720px){.nav a:not(.btn){display:none}}
+</style>
+<header class="top"><div class="wrap">
+<a class="logo" href="#home"><img src="snp_logo.png" alt="SNP Partners" width="107" height="46"></a>
+<nav class="nav" aria-label="주요 메뉴"><a href="#rates">단가표</a><a href="#services">서비스</a><a href="#flow">진행 방식</a><a href="#terms">차감 기준</a><a class="btn" href="#join">파트너 신청</a></nav>
+</div></header>
+
+<style>
+.hero{background:var(--navy);color:#FFFDF8}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(34px,4.6vw,54px);font-weight:900;color:#FFFDF8}
+.hero p{font-size:18px;margin:16px 0 0;max-width:34ch;color:#D5DEE8}
+.hero .acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.hero .b1{background:var(--or);color:#13283D}
+.hero .b2{border-color:#FFFDF8;color:#FFFDF8;background:transparent}
+.facts{display:flex;gap:10px 26px;flex-wrap:wrap;margin-top:28px;font-weight:700;font-size:15px}
+.facts b{font:900 26px 'Gothic A1',sans-serif;display:block;letter-spacing:-.02em}
+.board{background:#12283F;color:var(--cream);border-radius:22px;padding:22px;box-shadow:0 18px 0 -8px #C9A44C}
+.board h3{font-size:18px;display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
+.board h3 span{font:500 13px 'Noto Sans KR',sans-serif;color:#AEBBCB}
+.rows{display:grid;gap:8px;margin-top:16px}
+.r{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:12px;background:#1E3A55;border-radius:12px;padding:12px 14px}
+.r .m{font-weight:700}
+.r .c{font-size:13px;color:#AEBBCB;white-space:nowrap}
+.r .p{font:900 28px 'Gothic A1',sans-serif;color:#E2C47A;white-space:nowrap;letter-spacing:-.02em}
+.r .p small{font-size:14px;color:#AEBBCB;margin-left:2px}
+.board .note{font-size:13px;color:#AEBBCB;margin:12px 0 0}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band hero" id="home"><div class="wrap">
+<div>
+<h1>세종·충청 판매점을 위한 통신 3사 정책 파트너</h1>
+<p>9개 코드 정책을 매일 비교해 가장 높은 단가를 찾아 드립니다. 홍보물 제작까지 함께합니다.</p>
+<div class="acts"><a class="btn b1" href="#rates">이번 주 단가 보기</a><a class="btn b2" href="#join">파트너 신청</a></div>
+<div class="facts"><div><b>3사</b>SK · KT · LG</div><div><b>9개</b>코드 매일 비교</div><div><b>당일</b>즉개통 코드</div></div>
+</div>
+<div class="board" aria-label="이번 주 최대 단가">
+<h3>이번 주 최대 단가 <span>11/26~28 정책 · 만원</span></h3>
+<div class="rows" id="hot"></div>
+<p class="note">번호이동·최고 요금제 기준 최대값. 부가서비스·추가지원금 차감 전.</p>
+</div>
+</div></section>
+
+<style>
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:24px 0 14px;align-items:center}
+.tab{min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:700 15px 'Noto Sans KR',sans-serif;cursor:pointer}
+.tab[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.find{margin-left:auto;min-height:44px;border:2px solid var(--line);border-radius:12px;padding:0 14px;font-size:16px;background:var(--card);color:var(--ink);width:min(260px,100%)}
+.tblw{overflow-x:auto;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:10px 8px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+th{font-size:13px;color:var(--soft);font-weight:700;background:color-mix(in srgb,var(--line) 35%,var(--card))}
+th.car{font-size:15px;color:var(--ink);text-align:center;border-left:2px solid var(--line)}
+td.m,th.m{text-align:left;padding-left:16px;font-weight:700;position:sticky;left:0;background:var(--card)}
+th.m{background:color-mix(in srgb,var(--line) 35%,var(--card))}
+td.cl,th.cl{border-left:2px solid var(--line)}
+tr.g td{background:color-mix(in srgb,var(--or) 14%,var(--card));color:var(--ord);font-weight:800;text-align:left;padding-left:16px;font-size:14px}
+td.v{font-variant-numeric:tabular-nums;font-weight:700}
+td.v i{font-style:normal;font-size:12px;color:var(--soft);margin-left:3px;font-weight:500}
+td.na{color:color-mix(in srgb,var(--soft) 55%,transparent);font-weight:400}
+td.best{background:var(--hi);color:var(--ord)}
+td.best::before{content:"최고 ";font-size:11px;font-weight:700}
+.legend{font-size:14px;color:var(--soft);margin:12px 0 0}
+</style>
+<section class="band" id="rates"><div class="wrap">
+<h2>모델별 단가표</h2>
+<p class="lead">같은 통신사의 여러 코드 중 가장 높은 단가만 보여 드립니다. 칸마다 공은 공시지원금, 선은 선택약정 개통 기준입니다.</p>
+<div class="tabs" role="tablist" aria-label="단가표 구분">
+<button class="tab" role="tab" id="t-prem" aria-selected="true">프리미엄</button>
+<button class="tab" role="tab" id="t-low" aria-selected="false">중저가·키즈·효도폰</button>
+<input class="find" id="find" type="search" placeholder="모델 검색 (예: 아이폰17)" aria-label="모델 검색">
+</div>
+<div class="tblw"><table id="tbl"></table></div>
+<p class="legend" id="legend"></p>
+</div></section>
+
+<style>
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px;margin-top:28px}
+.sv{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.sv svg{width:44px;height:44px}
+.sv h3{font-size:20px;margin:14px 0 8px}
+.sv p{margin:0;color:var(--soft);font-size:15px}
+</style>
+<section class="band" id="services" style="background:color-mix(in srgb,var(--or) 8%,var(--bg))"><div class="wrap">
+<h2>단가표만 드리지 않습니다</h2>
+<p class="lead">재고 없이 개통하고, 홍보는 맡기세요. 판매점 혼자 하기 어려운 일을 함께합니다.</p>
+<div class="svc">
+<div class="sv"><svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#1C3A57"/><path d="M12 30V20M19 30V14M26 30V22M33 30V17" stroke="#E2C47A" stroke-width="4" stroke-linecap="round"/></svg><h3>3사 9개 코드 정책 비교</h3><p>매일 바뀌는 정책을 한 장으로 정리해 단톡방에 올립니다. 모델마다 가장 높은 코드를 바로 고르세요.</p></div>
+<div class="sv"><svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#1C3A57"/><rect x="11" y="12" width="22" height="16" rx="3" fill="none" stroke="#E2C47A" stroke-width="3.5"/><path d="M15 33h14" stroke="#E2C47A" stroke-width="3.5" stroke-linecap="round"/></svg><h3>시세표·당근 홍보물 제작</h3><p>사장님 매장 이름으로 시세표 이미지와 당근 소식 문구를 만들어 드립니다. 조건까지 적어 신고 걱정을 줄입니다.</p></div>
+<div class="sv"><svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#1C3A57"/><circle cx="17" cy="18" r="5" fill="none" stroke="#E2C47A" stroke-width="3.5"/><circle cx="29" cy="18" r="5" fill="none" stroke="#E2C47A" stroke-width="3.5"/><path d="M9 33c1-5 5-7 8-7s7 2 8 7M21 33c1-5 5-7 8-7s7 2 8 7" fill="none" stroke="#E2C47A" stroke-width="3.5" stroke-linecap="round"/></svg><h3>임직원 특판 제휴</h3><p>지역 기업·단체와 임직원 휴대폰 혜택 제휴를 맺습니다. 회사 비용 없이 직원 복지가 하나 늘어납니다.</p></div>
+<div class="sv"><svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#1C3A57"/><path d="M12 20l10-8 10 8v12H12z" fill="none" stroke="#E2C47A" stroke-width="3.5" stroke-linejoin="round"/><path d="M19 32v-6h6v6" stroke="#E2C47A" stroke-width="3.5"/></svg><h3>인터넷·TV 결합 정책</h3><p>휴대폰과 함께 받는 결합 정책을 같이 드립니다. 단말 배송이 없어 바로 진행할 수 있습니다.</p></div>
+</div>
+</div></section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px;margin-top:28px;counter-reset:s}
+.st{border-top:4px solid var(--or);padding-top:16px}
+.st b{font:900 34px 'Gothic A1',sans-serif;color:var(--ord);display:block;letter-spacing:-.02em}
+.st h3{font-size:19px;margin:6px 0}
+.st p{margin:0;color:var(--soft);font-size:15px}
+.priv{margin-top:26px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;font-size:15px}
+</style>
+<section class="band" id="flow"><div class="wrap">
+<h2>지금 하시던 방식 그대로입니다</h2>
+<div class="steps">
+<div class="st"><b>1</b><h3>정책 확인</h3><p>단톡방에서 오늘 단가와 차감 기준을 확인합니다.</p></div>
+<div class="st"><b>2</b><h3>접수</h3><p>정책처로 직접 접수하고 추천인에 SNP를 입력합니다.</p></div>
+<div class="st"><b>3</b><h3>개통·발송</h3><p>제휴 정책처에서 개통하고 단말을 택배로 보냅니다.</p></div>
+<div class="st"><b>4</b><h3>정산</h3><p>건별 정산 내역을 함께 확인합니다.</p></div>
+</div>
+<p class="priv">고객 서류는 판매점이 정책처로 직접 보냅니다. SNP Partners는 고객 개인정보를 받지 않습니다.</p>
+</div></section>
+
+<style>
+.terms{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(20px,4vw,48px);align-items:start}
+.tt{width:100%}
+.tt td,.tt th{text-align:left;white-space:normal}
+.tt td:first-child{font-weight:700;width:34%}
+@media(max-width:820px){.terms{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="terms" style="background:color-mix(in srgb,var(--or) 8%,var(--bg))"><div class="wrap terms">
+<div><h2>차감 기준, 미리 다 보여 드립니다</h2><p class="lead">정산서를 받고서야 아는 차감이 없도록 코드별 기준을 매일 공유합니다. 아래는 11월 정책 기준 요약입니다.</p></div>
+<div class="tblw"><table class="tt stack">
+<thead><tr><th>항목</th><th>범위</th><th>비고</th></tr></thead>
+<tbody>
+<tr><td>부가서비스 미유치</td><td>건당 -1만 ~ -8만원</td><td>통신사·코드별 상이</td></tr>
+<tr><td>추가지원금 미입력</td><td>-3만 ~ -20만원</td><td>접수 금액과 실제 금액이 같아야 개통</td></tr>
+<tr><td>요금제 유지</td><td>약 3~4개월</td><td>미유지 시 환수</td></tr>
+<tr><td>회선 유지</td><td>약 6개월</td><td>미유지 시 환수</td></tr>
+</tbody></table></div>
+</div></section>
+
+<style>
+.join{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:start}
+.join ul{padding-left:20px;color:var(--soft);margin:16px 0 0}
+.join li{margin:6px 0}
+form{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;display:grid;gap:14px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+label{display:grid;gap:6px;font-weight:700;font-size:15px}
+input,select,textarea{font:16px 'Noto Sans KR',sans-serif;min-height:46px;border:2px solid var(--line);border-radius:10px;padding:8px 12px;background:var(--bg);color:var(--ink);width:100%}
+textarea{min-height:90px;resize:vertical}
+.chk{display:flex;gap:8px;align-items:center;font-weight:500}
+.chk input{width:20px;min-height:20px}
+form .btn{background:var(--navy);color:#FFFDF8}
+.done{display:none;background:var(--hi);border-radius:14px;padding:16px;font-size:15px}
+.done pre{white-space:pre-wrap;font:14px/1.6 'Noto Sans KR',sans-serif;margin:10px 0;background:var(--card);padding:12px;border-radius:10px}
+.done .btn{background:var(--ink);color:var(--bg);min-height:44px}
+@media(max-width:820px){.join{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:500px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="join"><div class="wrap join">
+<div>
+<h2>비교용으로 한 건만 넣어보세요</h2>
+<p class="lead">지금 거래처는 그대로 두셔도 됩니다. 단가가 높은 모델만 넣어 보시고 정산까지 직접 확인하세요.</p>
+<ul><li>사전승낙서를 보유한 판매점만 참여할 수 있습니다.</li><li>신청 후 정책 단톡방에 초대해 드립니다.</li><li>홍보물 제작은 첫 거래 매장부터 지원합니다.</li><li>바로 문의: <a href="tel:01073574855" style="color:var(--ord);font-weight:700">010-7357-4855</a></li></ul>
+</div>
+<form id="f" novalidate>
+<div class="two"><label for="shop">매장명<input id="shop" required autocomplete="organization"></label><label for="name">대표자·담당자<input id="name" required autocomplete="name"></label></div>
+<div class="two"><label for="tel">연락처<input id="tel" type="tel" required autocomplete="tel" inputmode="tel"></label><label for="area">지역<select id="area"><option>세종</option><option>조치원</option><option>청주·오송</option><option>대전</option><option>충남</option><option>기타</option></select></label></div>
+<label for="pre">사전승낙서<select id="pre"><option>보유</option><option>신청 중</option><option>미보유</option></select></label>
+<fieldset style="border:0;padding:0;margin:0;display:grid;gap:8px"><legend style="font-weight:700;font-size:15px;margin-bottom:6px">관심 서비스</legend>
+<label class="chk"><input type="checkbox" id="s1" value="정책 비교" checked>정책 비교·단톡방</label>
+<label class="chk"><input type="checkbox" id="s2" value="홍보물 제작">시세표·당근 홍보물</label>
+<label class="chk"><input type="checkbox" id="s3" value="인터넷·TV 결합">인터넷·TV 결합</label></fieldset>
+<label for="msg">문의 내용<textarea id="msg" placeholder="주력 모델, 월 개통 건수 등"></textarea></label>
+<label class="chk"><input type="checkbox" id="agree" required>상담을 위한 연락처 수집·이용에 동의합니다</label>
+<p id="err" style="color:var(--ord);margin:0;font-size:14px" role="alert"></p>
+<button class="btn" type="submit">신청 내용 만들기</button>
+<div class="done" id="done"><b>신청 내용이 준비됐습니다.</b> 아래 내용을 복사해 010-7357-4855로 문자나 카톡을 보내 주세요.<pre id="out"></pre><button class="btn" type="button" id="copy">복사하기</button> <span id="cmsg" style="font-size:14px"></span></div>
+</form>
+</div></section>
+
+<style>
+footer{background:var(--navy);color:#D5DEE8;font-size:14px}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:24px}
+footer b{color:var(--cream);font:900 20px 'Gothic A1',sans-serif}
+footer p{margin:6px 0}
+@media(max-width:720px){footer .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer class="band"><div class="wrap">
+<div><b>SNP Partners</b><p>대표자전화 <a href="tel:01073574855" style="color:#FFFDF8;font-weight:700">010-7357-4855</a></p><p>세종특별자치시 아름서1길 13-1, 303호(아름동, 마드리드R)</p><p>SNP Partners는 이동통신 판매점이 아닌 정책·영업 파트너입니다. 고객 접수와 개통은 사전승낙을 받은 제휴 정책처에서 진행합니다. 표시된 단가는 판매점이 받는 정책 단가(리베이트)의 최대값이며 고객 판매가가 아닙니다.</p></div>
+<div class="biz"><p>상호: 애스앤피 파트너스(SNP Partners) · 대표자: 박현찬</p><p>사업자등록번호: 287-09-03572 · 통신판매업 신고번호: 2026-세종아름-0342</p><p>업태: 도매 및 소매업 · 종목: 전자상거래 소매업</p><p>주소: 세종특별자치시 아름서1길 13-1, 303호(아름동, 마드리드R)</p><p>개인정보 보호책임자: 박현찬 · 대표자전화: 010-7357-4855</p><p>© 2026 SNP Partners</p></div>
+</div></footer>
+
+<script>
+{
+const D={"prem": [{"g": "갤럭시 S", "n": "S26", "SK": [[95, "선"], [95, "선"]], "KT": [[82, "선"], [70, "선"]], "LG": [[97, "공"], [77, "선"]]}, {"g": "갤럭시 S", "n": "S26+", "SK": [[75, "공"], [70, "공"]], "KT": [[72, "선"], [54, "선"]], "LG": [[96, "선"], [71, "선"]]}, {"g": "갤럭시 S", "n": "S26 울트라", "SK": [[85, "공"], [80, "선"]], "KT": [[72, "선"], [54, "선"]], "LG": [[96, "선"], [71, "선"]]}, {"g": "갤럭시 S", "n": "S25", "SK": [[64, "선"], [66, "선"]], "KT": [[81, "선"], [69, "선"]], "LG": [[54, "선"], [75, "선"]]}, {"g": "갤럭시 S", "n": "S25 엣지", "SK": [[88, "선"], [69, "선"]], "KT": [[81, "선"], [78, "선"]], "LG": [[86, "선"], [78, "선"]]}, {"g": "갤럭시 S", "n": "S25 울트라", "SK": [[96, "선"], [36, "선"]], "KT": [null, null], "LG": [[52, "공"], [67, "선"]]}, {"g": "갤럭시 S", "n": "S741", "SK": [[50, "공"], [44, "선"]], "KT": [[44, "선"], [44, "선"]], "LG": [[78, "공"], [45, "선"]]}, {"g": "폴더블", "n": "플립8", "SK": [[98, "공"], [86, "선"]], "KT": [[71, "선"], [59, "선"]], "LG": [[77, "공"], [91, "공"]]}, {"g": "폴더블", "n": "폴드8 와이드", "SK": [[83, "공"], [96, "선"]], "KT": [[75, "선"], [66, "선"]], "LG": [[84, "공"], [86, "공"]]}, {"g": "폴더블", "n": "폴드8 울트라", "SK": [[98, "공"], [96, "선"]], "KT": [[71, "선"], [59, "선"]], "LG": [[77, "공"], [91, "공"]]}, {"g": "폴더블", "n": "F966", "SK": [[41, "선"], [29, "선"]], "KT": [[59, "선"], [56, "선"]], "LG": [[112, "공"], [101, "공"]]}, {"g": "폴더블", "n": "F766", "SK": [null, null], "KT": [null, null], "LG": [[49, "공"], [39, "공"]]}, {"g": "폴더블", "n": "F761", "SK": [[58, "선"], [68, "선"]], "KT": [null, null], "LG": [null, null]}, {"g": "아이폰", "n": "아이폰18 프로", "SK": [[83, "선"], [63, "공"]], "KT": [[76, "선"], [61, "선"]], "LG": [[92, "공"], [64, "선"]]}, {"g": "아이폰", "n": "아이폰18 프로맥스", "SK": [[83, "선"], [84, "선"]], "KT": [[76, "선"], [61, "선"]], "LG": [[92, "공"], [64, "선"]]}, {"g": "아이폰", "n": "아이폰 듀오", "SK": [[62, "선"], [43, "선"]], "KT": [[53, "선"], [46, "선"]], "LG": [[44, "선"], [42, "선"]]}, {"g": "아이폰", "n": "아이폰17", "SK": [[62, "선"], [54, "공"]], "KT": [[62, "선"], [54, "선"]], "LG": [[83, "공"], [45, "선"]]}, {"g": "아이폰", "n": "아이폰17 에어", "SK": [[75, "공"], [74, "공"]], "KT": [[63, "선"], [57, "선"]], "LG": [[127, "공"], [42, "선"]]}, {"g": "아이폰", "n": "아이폰17 프로", "SK": [[62, "선"], [43, "선"]], "KT": [[62, "선"], [54, "선"]], "LG": [[83, "공"], [45, "선"]]}, {"g": "아이폰", "n": "아이폰17 프로맥스", "SK": [[57, "선"], [43, "선"]], "KT": [[62, "선"], [54, "선"]], "LG": [[83, "공"], [42, "선"]]}, {"g": "아이폰", "n": "아이폰17e", "SK": [[66, "공"], [44, "선"]], "KT": [null, null], "LG": [[46, "선"], [45, "선"]]}, {"g": "아이폰", "n": "아이폰16", "SK": [[71, "선"], [55, "선"]], "KT": [null, null], "LG": [[109, "공"], [53, "선"]]}, {"g": "아이폰", "n": "아이폰16 프로", "SK": [[66, "선"], [52, "선"]], "KT": [null, null], "LG": [[100, "공"], [47, "선"]]}, {"g": "아이폰", "n": "아이폰16e", "SK": [[71, "공"], [57, "선"]], "KT": [null, null], "LG": [[76, "공"], [64, "선"]]}], "low": [{"g": "중저가", "n": "A175", "SK": [[59, "선"], null, [60, "선"]], "KT": [[40, "선"], [45, "선"], [50, "선"]], "LG": [[48, "선"], [34, "선"], [31, "선"]]}, {"g": "중저가", "n": "A185", "SK": [[47, "선"], null, [50, "선"]], "KT": [[46, "선"], [41, "선"], [46, "선"]], "LG": [[32, "선"], [30, "선"], [20, "선"]]}, {"g": "중저가", "n": "A176", "SK": [null, null, null], "KT": [null, null, null], "LG": [[67, "선"], [36, "선"], [31, "선"]]}, {"g": "중저가", "n": "A376", "SK": [[28, "선"], null, null], "KT": [[42, "선"], [49, "선"], [57, "선"]], "LG": [null, null, null]}, {"g": "중저가", "n": "A276", "SK": [null, null, null], "KT": [[42, "선"], [49, "선"], [57, "선"]], "LG": [null, null, null]}, {"g": "중저가", "n": "A576", "SK": [[45, "선"], null, [22, "선"]], "KT": [null, null, null], "LG": [null, null, null]}, {"g": "중저가", "n": "M176", "SK": [[51, "선"], [36, "공"], [58, "선"]], "KT": [null, null, null], "LG": [null, null, null]}, {"g": "중저가", "n": "M366", "SK": [null, null, null], "KT": [[51, "선"], [43, "선"], [56, "선"]], "LG": [null, null, null]}, {"g": "중저가", "n": "M140", "SK": [[39, "선"], null, [46, "선"]], "KT": [null, null, null], "LG": [[34, "선"], [25, "선"], [31, "선"]]}, {"g": "중저가", "n": "M130", "SK": [null, null, null], "KT": [[49, "선"], [24, "선"], [49, "선"]], "LG": [null, null, null]}, {"g": "중저가", "n": "M150S", "SK": [null, null, [34, "선"]], "KT": [null, null, null], "LG": [null, null, null]}]};
+const CARS=['SK','KT','LG'];
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const hot=[['아이폰17 에어','LG',127],['폴더블8 (플립·폴드)','SK',98],['갤럭시 S26','LG',97],['아이폰18 프로','LG',92],['인터넷 + TV 결합','LG',125]];
+$('#hot').innerHTML=hot.map(([m,c,p])=>`<div class="r"><span class="m">${esc(m)}</span><span class="c">${c}</span><span class="p">${p}<small>만원</small></span></div>`).join('');
+let mode='prem';
+const render=()=>{
+  const low=mode==='low';
+  const types=low?['번이','기변','신규']:['번호이동','기기변경'];
+  const q=$('#find').value.trim().toLowerCase().replace(/\s/g,'');
+  const rows=(low?D.low:D.prem).filter(r=>!q||r.n.toLowerCase().replace(/\s/g,'').includes(q));
+  let h=`<thead><tr><th class="m" rowspan="2">모델</th>${CARS.map(c=>`<th class="car" colspan="${types.length}">${c}</th>`).join('')}</tr><tr>${CARS.map(()=>types.map((t,i)=>`<th class="${i===0?'cl':''}">${t}</th>`).join('')).join('')}</tr></thead><tbody>`;
+  let g='';
+  for(const r of rows){
+    if(!low&&r.g!==g){g=r.g;h+=`<tr class="g"><td colspan="${1+CARS.length*types.length}">${esc(g)}</td></tr>`;}
+    const best=types.map((_,i)=>{const vs=CARS.map(c=>r[c][i]).filter(Boolean);return vs.length>1?Math.max(...vs.map(v=>v[0])):null;});
+    h+=`<tr><td class="m">${esc(r.n)}</td>`;
+    for(const c of CARS)types.forEach((_,i)=>{const v=r[c][i];const cl=i===0?' cl':'';h+=v?`<td class="v${cl}${v[0]===best[i]?' best':''}">${v[0]}<i>${v[1]}</i></td>`:`<td class="v na${cl}">-</td>`;});
+    h+='</tr>';
+  }
+  if(!rows.length)h+=`<tr><td class="m" colspan="${1+CARS.length*types.length}">검색한 모델이 없습니다. 단톡방에서 전 모델 정책을 확인해 주세요.</td></tr>`;
+  $('#tbl').innerHTML=h+'</tbody>';
+  $('#legend').textContent=low?'요금제 구간과 상관없이 가장 높은 값입니다. 단위 만원, 11/26~28 정책 기준, 차감 전.':'SK 베스트109 · KT 초이스130 · LG 플러스플랜115 기준. 단위 만원, 11/26~28 정책 기준, 차감 전. 최고 = 같은 모델·유형에서 통신사끼리 비교해 가장 높은 단가.';
+};
+const setMode=m=>{mode=m;$('#t-prem').setAttribute('aria-selected',m==='prem');$('#t-low').setAttribute('aria-selected',m==='low');render();};
+$('#t-prem').addEventListener('click',()=>setMode('prem'));
+$('#t-low').addEventListener('click',()=>setMode('low'));
+$('#find').addEventListener('input',render);
+render();
+$('#f').addEventListener('submit',e=>{
+  e.preventDefault();
+  const v=id=>$('#'+id).value.trim();
+  if(!v('shop')||!v('name')||!v('tel')){$('#err').textContent='매장명, 담당자, 연락처를 입력해 주세요.';return;}
+  if(!$('#agree').checked){$('#err').textContent='연락처 수집·이용에 동의해 주세요.';return;}
+  $('#err').textContent='';
+  const svc=['s1','s2','s3'].filter(id=>$('#'+id).checked).map(id=>$('#'+id).value).join(', ')||'없음';
+  $('#out').textContent=`[SNP Partners 파트너 신청]\n매장명: ${v('shop')}\n담당자: ${v('name')}\n연락처: ${v('tel')}\n지역: ${v('area')}\n사전승낙서: ${v('pre')}\n관심 서비스: ${svc}\n문의: ${v('msg')||'-'}`;
+  $('#done').style.display='block';
+});
+$('#copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('#out').textContent);$('#cmsg').textContent='복사했습니다.';}catch(_){$('#cmsg').textContent='복사가 막혀 있습니다. 위 내용을 길게 눌러 복사해 주세요.';}});
+}
+</script>
+</body>
+</html>
