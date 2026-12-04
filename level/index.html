@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>갓생 레벨 테스트 · 내 고정비 직업과 레벨은? | SNP</title>
+<meta name="description" content="1분, 8문항. 휴대폰·인터넷·렌탈 고정비로 알아보는 나의 갓생 직업과 레벨.">
+<meta property="og:title" content="갓생 레벨 테스트 · 너는 무슨 직업, 몇 레벨?">
+<meta property="og:description" content="1분이면 끝! 내 고정비로 알아보는 갓생 직업과 레벨">
+<link rel="icon" href="../snp_logo.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@500;700;800;900&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root{--bg:#F3F1FA;--ink:#1A1A2E;--soft:#5E6275;--card:#fff;--line:#E3E0EF;--navy:#1C3A57;--gold:#C9A44C;--goldl:#E2C47A;--pur:#6B5BD6;--hp:#3DBE7A}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'Noto Sans KR',system-ui,sans-serif;word-break:keep-all;min-height:100vh;display:flex;flex-direction:column;align-items:center}
+h1,h2,h3{font-family:'Gothic A1','Noto Sans KR',sans-serif;letter-spacing:-.02em;line-height:1.2;margin:0}
+button{font-family:inherit}
+button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.app{width:100%;max-width:480px;padding:20px 16px 40px;flex:1}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.top img{height:30px}
+.top span{font-size:13px;color:var(--soft);font-weight:700}
+.scr{display:none}.scr.on{display:block;animation:in .35s ease}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.scr.on{animation:none}*{transition:none!important}}
+.panel{background:var(--card);border-radius:26px;padding:26px 22px;box-shadow:0 10px 0 -4px #D8D3EC}
+/* intro */
+.badge{display:inline-block;background:var(--navy);color:#fff;font-weight:700;font-size:13px;padding:4px 12px;border-radius:999px}
+.intro h1{font-size:38px;font-weight:900;margin:14px 0 8px}
+.intro h1 em{font-style:normal;color:var(--pur)}
+.intro p{color:var(--soft);margin:0}
+.parade{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:22px 0}
+.parade div{background:#F6F4FC;border-radius:18px;padding:6px 4px 8px;text-align:center;font-size:12.5px;font-weight:700;color:var(--soft)}
+.parade svg{width:100%;height:auto;display:block}
+.big{width:100%;min-height:58px;border:0;border-radius:18px;background:var(--navy);color:#fff;font-size:18px;font-weight:800;cursor:pointer}
+.big:hover{background:#244a6f}
+.meta{display:flex;justify-content:center;gap:14px;margin-top:12px;font-size:13px;color:var(--soft)}
+/* question */
+.prog{height:10px;background:#E6E2F3;border-radius:99px;overflow:hidden}
+.prog i{display:block;height:100%;background:linear-gradient(90deg,var(--pur),var(--gold));border-radius:99px;transition:width .3s}
+.qn{display:flex;justify-content:space-between;font-size:13px;font-weight:700;color:var(--soft);margin:10px 0 18px}
+.qn button{border:0;background:none;color:var(--soft);font-weight:700;cursor:pointer;padding:0}
+.qh{font-size:24px;font-weight:900;margin-bottom:6px}
+.qs{color:var(--soft);font-size:14px;margin:0 0 18px}
+.opts{display:grid;gap:10px}
+.opt{display:flex;align-items:center;gap:12px;text-align:left;width:100%;min-height:58px;padding:12px 16px;border:2px solid var(--line);border-radius:16px;background:#fff;font-size:16px;font-weight:500;color:var(--ink);cursor:pointer}
+.opt:hover{border-color:var(--pur);background:#F8F6FF}
+.opt b{font-size:22px;width:28px;text-align:center;flex:none}
+/* result */
+.res{text-align:center}
+.res .cls{font-size:14px;font-weight:700;color:var(--soft)}
+.res .char{width:220px;margin:6px auto 0}
+.res .char svg{width:100%;height:auto;display:block}
+.lv{font:900 46px 'Gothic A1',sans-serif;letter-spacing:-.03em;margin:4px 0 0}
+.lv small{font-size:22px;color:var(--soft)}
+.title{font-size:24px;font-weight:900;margin:2px 0 4px}
+.tier{display:inline-block;font-size:12.5px;font-weight:700;padding:3px 10px;border-radius:999px;background:#F1EEFB;color:var(--pur)}
+.bar{height:16px;background:#ECEAF4;border-radius:99px;margin:16px 0 6px;overflow:hidden}
+.bar i{display:block;height:100%;border-radius:99px;transition:width 1s ease}
+.leak{font-size:15px;color:var(--soft)}
+.leak b{color:#D2463C;font-size:18px}
+.desc{background:#F6F4FC;border-radius:16px;padding:14px 16px;text-align:left;font-size:15px;margin:16px 0 0}
+.quests{text-align:left;margin:18px 0 0}
+.quests h3{font-size:17px;margin-bottom:8px}
+.q{display:flex;justify-content:space-between;gap:10px;align-items:center;border:1px solid var(--line);border-radius:14px;padding:11px 14px;margin-top:8px;font-size:15px}
+.q span{font-weight:800;color:var(--hp);white-space:nowrap}
+.acts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
+.btn2{min-height:50px;border-radius:14px;border:2px solid var(--navy);background:#fff;color:var(--navy);font-weight:800;font-size:15px;cursor:pointer}
+.btn2.fill{background:var(--navy);color:#fff}
+.cta{margin-top:12px;background:linear-gradient(135deg,#1C3A57,#3a2f7a);color:#fff;border-radius:18px;padding:16px;text-align:left}
+.cta b{font-size:17px}.cta p{margin:4px 0 10px;font-size:14px;color:#D3DDE8}
+.cta button{width:100%;min-height:48px;border:0;border-radius:12px;background:var(--gold);color:#13283D;font-weight:800;font-size:16px;cursor:pointer}
+.cta button:disabled{opacity:.6;cursor:not-allowed}
+.retry{display:block;margin:16px auto 0;border:0;background:none;color:var(--soft);font-weight:700;cursor:pointer;text-decoration:underline}
+.note{font-size:12px;color:var(--soft);margin-top:14px}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#1A1A2E;color:#fff;padding:10px 18px;border-radius:999px;font-size:14px;opacity:0;transition:opacity .3s;pointer-events:none}
+footer{font-size:11.5px;color:#8A8EA0;text-align:center;padding:0 16px 24px;max-width:480px}
+</style>
+</head>
+<body>
+<main class="app">
+<div class="top"><a href="../"><img src="../snp_logo.png" alt="SNP Partners"></a><span id="shopTag">세종 생활 플랫폼</span></div>
+
+<section class="scr on" id="s-intro"><div class="panel intro">
+<span class="badge">1분 · 8문항</span>
+<h1><em>갓생</em> 레벨 테스트</h1>
+<p>휴대폰·인터넷·렌탈, 내 고정비로 알아보는<br>나의 갓생 <b>직업</b>과 <b>레벨</b>은?</p>
+<div class="parade" id="parade"></div>
+<button class="big" id="start">테스트 시작하기</button>
+<div class="meta"><span>⏱ 1분</span><span>🔒 개인정보 입력 없음</span><span>🎁 무료</span></div>
+</div></section>
+
+<section class="scr" id="s-q"><div class="panel">
+<div class="prog"><i id="pbar"></i></div>
+<div class="qn"><button id="back" type="button">← 이전</button><span id="qnum"></span></div>
+<h2 class="qh" id="qh"></h2>
+<p class="qs" id="qs"></p>
+<div class="opts" id="opts"></div>
+</div></section>
+
+<section class="scr" id="s-r"><div class="panel res">
+<div class="cls">나의 갓생 직업은</div>
+<div class="char" id="rchar"></div>
+<div class="lv" id="rlv"></div>
+<div class="title" id="rtitle"></div>
+<span class="tier" id="rtier"></span>
+<div class="bar"><i id="rbar"></i></div>
+<div class="leak" id="rleak"></div>
+<div class="desc" id="rdesc"></div>
+<div class="quests"><h3>⚔️ 레벨업 퀘스트</h3><div id="rq"></div></div>
+<div class="acts"><button class="btn2 fill" id="share" type="button">결과 카드 공유</button><button class="btn2" id="copy" type="button">링크 복사</button></div>
+<div class="cta"><b>퀘스트, 대신 깨 드릴게요</b><p id="ctaTxt">내 결과에 맞는 휴대폰·인터넷·렌탈 조합을 무료로 짜 드립니다.</p><button id="ctaBtn" type="button"></button></div>
+<button class="retry" id="retry" type="button">다시 하기</button>
+<p class="note">레벨과 금액은 응답을 바탕으로 한 참고용 추정치이며, 실제 절감액은 요금제·약정 조건에 따라 달라집니다.</p>
+</div></section>
+</main>
+<footer>애스앤피 파트너스(SNP Partners) · 대표 박현찬 · 사업자등록번호 287-09-03572 · 통신판매업 2026-세종아름-0342 · 세종특별자치시 아름서1길 13-1, 303호</footer>
+<div id="toast" role="status"></div>
+
+<script>
+const PENDING=true; // 사전승낙 심사 중이면 상담 버튼 잠금
+const $=s=>document.querySelector(s);
+const shop=new URLSearchParams(location.search).get('s');
+if(shop)$('#shopTag').textContent=`${shop} 추천`;
+
+/* ---------- characters ---------- */
+const CLS={
+ mage:{n:'절약 마법사',e:'🧙',robe:'#6B5BD6',robe2:'#5442BF',d:'요금제와 알뜰폰을 다룰 줄 아는 마법사. 이미 남들보다 덜 내고 있지만, 마력을 더 모을 구멍이 남아 있어요.'},
+ knight:{n:'결합 기사',e:'⚔️',robe:'#4A6E96',robe2:'#36557A',d:'휴대폰과 인터넷을 한데 묶어 방어하는 기사. 결합은 잘하지만 약정 갱신 타이밍을 놓치면 갑옷에 금이 가요.'},
+ archer:{n:'타이밍 궁수',e:'🏹',robe:'#3E8E5E',robe2:'#2D7049',d:'약정 만료일을 정확히 노리는 궁수. 바꿀 때를 아는 사람이라, 화살 한 발로 큰 혜택을 맞힐 수 있어요.'},
+ guardian:{n:'렌탈 수호자',e:'🛡',robe:'#2F86A6',robe2:'#226A85',d:'정수기·비데까지 집을 지키는 수호자. 다만 약정 끝난 렌탈이 방패를 무겁게 만들고 있을 수 있어요.'},
+ adventurer:{n:'이사 모험가',e:'🎒',robe:'#D9822B',robe2:'#B86A1C',d:'곧 새 마을로 떠나는 모험가. 이사는 고정비를 한 번에 리셋할 최고의 찬스! 짐 싸기 전에 장비부터 바꿔요.'},
+ novice:{n:'견습 용사',e:'🐣',robe:'#8E9AAB',robe2:'#717D8E',d:'모험을 막 시작한 견습 용사. 아직 모르는 게 많을 뿐, 지금 바꾸면 레벨이 가장 빨리 오르는 단계예요.'}
+};
+const TIER=[{n:'견습 복장',metal:'#B07A45',metal2:'#8A5C30',cape:'#8C6A4F'},{n:'정식 복장',metal:'#C9D2DC',metal2:'#97A3B0',cape:'#2E5A88'},{n:'전설 복장',metal:'#F0CC6A',metal2:'#C9A44C',cape:'#C9A44C'}];
+function charSVG(k,t){const c=CLS[k],T=TIER[t];
+ const skin='#FFDCC2',hair='#5A3E2B';
+ let back='',front='',hat='',hand='';
+ const cape=`<path d="M62 124 Q36 176 50 206 L150 206 Q164 176 138 124Z" fill="${T.cape}"/>${t===0?`<path d="M58 176 l10 8 -6 10" stroke="#6E513B" stroke-width="2" fill="none"/>`:''}`;
+ const aura=t===2?`<circle cx="100" cy="112" r="96" fill="url(#gl${k})"/>`:t===1?`<circle cx="100" cy="112" r="92" fill="#EEF1F6"/>`:`<circle cx="100" cy="112" r="92" fill="#F3EEE7"/>`;
+ const spark=t===2?`<g fill="#F0CC6A"><path d="M24 54 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z"/><path d="M170 40 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z"/><path d="M176 150 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z"/></g>`:'';
+ const bangs=`<path d="M57 78 Q58 34 100 33 Q142 34 143 78 Q130 60 112 62 Q104 52 96 62 Q72 58 57 78Z" fill="${hair}"/>`;
+ if(k==='mage'){hat=`<path d="M48 64 Q100 50 152 64 Q140 74 100 73 Q60 74 48 64Z" fill="${c.robe2}"/><path d="M64 63 Q84 30 104 2 Q118 30 136 63Z" fill="${c.robe}"/><path d="M98 34 l3 7 7 1 -5 5 1 7 -6 -3 -6 3 1 -7 -5 -5 7 -1z" fill="${T.metal}"/>`;
+  hand=`<path d="M150 204 L152 104" stroke="${T.metal2}" stroke-width="6" stroke-linecap="round"/><circle cx="152" cy="98" r="11" fill="${T.metal}" stroke="${T.metal2}" stroke-width="3"/><text x="152" y="103" font-size="12" font-weight="900" text-anchor="middle" fill="${T.metal2}">₩</text>`;}
+ if(k==='knight'){hat=`<path d="M55 76 Q54 30 100 29 Q146 30 145 76 Q122 66 100 66 Q78 66 55 76Z" fill="${T.metal}" stroke="${T.metal2}" stroke-width="3"/><path d="M100 29 Q112 8 130 12 Q116 18 108 32Z" fill="#D2463C"/><rect x="96" y="30" width="8" height="34" rx="3" fill="${T.metal2}"/>`;
+  hand=`<rect x="147" y="96" width="8" height="64" rx="3" fill="${T.metal}" stroke="${T.metal2}" stroke-width="2"/><rect x="139" y="156" width="24" height="7" rx="3" fill="${T.metal2}"/><rect x="148" y="162" width="6" height="16" rx="2" fill="#6E513B"/>`;
+  front=`<path d="M30 132 L66 126 L66 166 Q66 188 48 198 Q30 188 30 166Z" fill="${c.robe}" stroke="${T.metal2}" stroke-width="3"/><g stroke="${T.metal}" stroke-width="4" fill="none"><ellipse cx="42" cy="160" rx="7" ry="5"/><ellipse cx="54" cy="160" rx="7" ry="5"/></g>`;}
+ if(k==='archer'){hat=`<path d="M48 96 Q42 28 100 26 Q158 28 152 96 Q146 60 100 56 Q54 60 48 96Z" fill="${c.robe}"/><path d="M100 26 Q96 12 108 6" stroke="${c.robe2}" stroke-width="5" fill="none" stroke-linecap="round"/>`;
+  front=`<path d="M44 106 Q14 156 44 206" stroke="${T.metal2}" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M44 106 L44 206" stroke="#E9E4D8" stroke-width="2"/>`;
+  back=`<rect x="130" y="112" width="14" height="44" rx="5" fill="#8A5C30" transform="rotate(18 137 134)"/><g stroke="${T.metal}" stroke-width="3"><path d="M138 104 l6 -10"/><path d="M146 108 l8 -8"/></g>`;}
+ if(k==='guardian'){hat=`<path d="M58 72 Q58 34 100 33 Q142 34 142 72 Q100 62 58 72Z" fill="${T.metal}" stroke="${T.metal2}" stroke-width="3"/><circle cx="100" cy="36" r="6" fill="${c.robe}"/>`;
+  front=`<path d="M22 124 L78 116 L78 164 Q78 194 50 206 Q22 194 22 164Z" fill="${T.metal}" stroke="${T.metal2}" stroke-width="4"/><path d="M50 136 Q62 154 62 164 a12 12 0 0 1 -24 0 Q38 154 50 136Z" fill="${c.robe}"/>`;}
+ if(k==='adventurer'){hat=`<path d="M58 64 Q58 36 100 35 Q142 36 142 64Z" fill="${c.robe}"/><path d="M96 62 L160 66 Q156 74 148 74 L96 70Z" fill="${c.robe2}"/>${t>0?`<circle cx="100" cy="40" r="5" fill="${T.metal}"/>`:''}`;
+  back=`<rect x="122" y="120" width="40" height="52" rx="10" fill="#8A5C30"/><rect x="128" y="132" width="28" height="14" rx="4" fill="#6E4A27"/><circle cx="142" cy="152" r="4" fill="${T.metal}"/>`;
+  front=`<rect x="36" y="150" width="30" height="22" rx="4" fill="#F4E7C8" stroke="#C9A44C" stroke-width="2" transform="rotate(-10 51 161)"/><path d="M42 160 l6 -4 6 6 6 -4" stroke="#D2463C" stroke-width="2" fill="none" transform="rotate(-10 51 161)"/>`;}
+ if(k==='novice'){hat=`<path d="M56 62 Q100 46 144 62 L144 71 Q100 56 56 71Z" fill="#E0574C"/><path d="M144 64 q14 -6 18 4 q-10 0 -16 4 q10 6 6 14 q-6 -10 -10 -14Z" fill="#E0574C"/>`;
+  hand=`<path d="M148 204 L152 120" stroke="#A0703C" stroke-width="7" stroke-linecap="round"/><circle cx="152" cy="118" r="5" fill="#8A5C30"/>`;}
+ const crown=t===2?`<path d="M80 ${k==='mage'?6:20} l8 10 12 -12 12 12 8 -10 -4 18 h-32z" fill="#F0CC6A" stroke="#C9A44C" stroke-width="2" ${k==='mage'?'transform="translate(40 30) scale(.6)"':''}/>`:'';
+ return `<svg viewBox="0 0 200 224" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${c.n} ${T.n}">
+<defs><radialGradient id="gl${k}"><stop offset="0" stop-color="#FFF4D2"/><stop offset="1" stop-color="#FBE7A8"/></radialGradient></defs>
+${aura}${spark}${back}${cape}
+<path d="M62 206 Q60 142 100 122 Q140 142 138 206Z" fill="${c.robe}"/>
+<path d="M88 124 L100 146 L112 124" fill="none" stroke="${c.robe2}" stroke-width="4"/>
+<rect x="72" y="176" width="56" height="8" rx="4" fill="${T.metal2}"/>
+<ellipse cx="84" cy="208" rx="13" ry="7" fill="#4A3426"/><ellipse cx="116" cy="208" rx="13" ry="7" fill="#4A3426"/>
+<circle cx="100" cy="80" r="44" fill="${skin}"/>
+${bangs}
+<ellipse cx="84" cy="86" rx="4.5" ry="6" fill="#2B2B33"/><ellipse cx="116" cy="86" rx="4.5" ry="6" fill="#2B2B33"/>
+<circle cx="85.5" cy="84" r="1.6" fill="#fff"/><circle cx="117.5" cy="84" r="1.6" fill="#fff"/>
+<ellipse cx="73" cy="98" rx="7" ry="4" fill="#FF9EA8" opacity=".55"/><ellipse cx="127" cy="98" rx="7" ry="4" fill="#FF9EA8" opacity=".55"/>
+<path d="M93 100 Q100 106 107 100" stroke="#B5584E" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+${hat}${crown}${hand}
+<circle cx="60" cy="164" r="8" fill="${skin}"/><circle cx="148" cy="164" r="8" fill="${skin}"/>
+${front}
+</svg>`;}
+$('#parade').innerHTML=Object.keys(CLS).map((k,i)=>`<div>${charSVG(k,i%3)}${CLS[k].n}</div>`).join('');
+
+/* ---------- questions ---------- */
+const Q=[
+ {h:'내 휴대폰 요금, 한 달에 얼마쯤 내요?',s:'기기 할부 빼고, 통신 요금만요',o:[['🪙','3만원 이하',2.5],['💵','3~5만원',4],['💸','5~8만원',6.5],['🔥','8만원 이상',9]]},
+ {h:'데이터는 실제로 얼마나 써요?',s:'지난달을 떠올려 보세요',o:[['📶','거의 와이파이만',2],['📱','적당히 (출퇴근 유튜브 정도)',3.5],['🚀','무제한 아니면 못 살아',6]]},
+ {h:'지금 폰, 산 지 얼마나 됐어요?',o:[['✨','1년 안 됨',0],['📆','1~2년',1],['⏳','2~3년',2],['🦖','3년 넘음',3]]},
+ {h:'알뜰폰 써 본 적 있어요?',o:[['😎','지금 쓰는 중',2],['🤔','써 본 적은 있음',1],['🙅','한 번도 없음',0]]},
+ {h:'내 인터넷·TV 약정, 언제 끝나요?',o:[['🔒','1년 넘게 남음',0],['⏰','1년 안에 끝남',1],['⌛','이미 끝났음',2],['❓','잘 모르겠음',3],['🚫','집 인터넷 없음',4]]},
+ {h:'휴대폰이랑 인터넷, 결합 할인 받고 있어요?',o:[['🔗','받고 있음',0],['✂️','안 받고 있음',1],['❓','잘 모르겠음',2]]},
+ {h:'내 이름으로 렌탈 중인 가전 있어요?',s:'정수기·비데·공기청정기·안마의자 등',o:[['🙆','없음',0],['💧','1개, 약정 중',1],['⌛','약정 끝난 게 있음',2],['📦','2개 이상',3]]},
+ {h:'1년 안에 이사 계획 있어요?',o:[['🏠','있어요',1],['🛋','없어요',0]]}
+];
+let A=[],qi=0;
+function show(id){document.querySelectorAll('.scr').forEach(s=>s.classList.toggle('on',s.id===id));window.scrollTo({top:0});}
+function drawQ(){const q=Q[qi];$('#pbar').style.width=((qi)/Q.length*100)+'%';$('#qnum').textContent=`${qi+1} / ${Q.length}`;
+ $('#qh').textContent=q.h;$('#qs').textContent=q.s||'';$('#back').style.visibility=qi?'visible':'hidden';
+ $('#opts').innerHTML=q.o.map((o,i)=>`<button class="opt" type="button" data-i="${i}"><b>${o[0]}</b>${o[1]}</button>`).join('');}
+$('#opts').onclick=e=>{const b=e.target.closest('.opt');if(!b)return;A[qi]=+b.dataset.i;if(qi<Q.length-1){qi++;drawQ();}else result();};
+$('#back').onclick=()=>{if(qi){qi--;drawQ();}};
+$('#start').onclick=()=>{A=[];qi=0;drawQ();show('s-q');};
+$('#retry').onclick=()=>{show('s-intro');};
+
+/* ---------- scoring ---------- */
+let R=null;
+function result(){
+ const bill=Q[0].o[A[0]][2],fitBase=Q[1].o[A[1]][2],mvno=A[3]===0;
+ const fit=mvno?fitBase*0.6:fitBase;
+ let L=0,quests=[];
+ const lp=Math.max(0,bill-fit);if(lp>0.4){L+=lp;quests.push([`쓰는 만큼만 내는 요금제로 맞추기`,Math.min(25,Math.round(lp*9))]);}
+ if(A[2]>=2&&!mvno){const v=bill*0.15;L+=v;quests.push(['폰 바꿀 때 됐어요, 약정·기기 새로 짜기',Math.round(v*9)]);}
+ if(A[3]===2&&A[1]===0){L+=0.8;quests.push(['와이파이 위주라면 알뜰폰 체험하기',7]);}
+ const net=A[4];
+ if(net===2){L+=1.5;quests.push(['약정 끝난 인터넷, 갈아타고 혜택 받기',14]);}
+ else if(net===3){L+=0.8;quests.push(['내 인터넷 약정 만료일 확인하기',7]);}
+ else if(net===1){L+=0.4;quests.push(['인터넷 만료 3개월 전 알림 걸어 두기',4]);}
+ if(net!==4){if(A[5]===1){L+=1;quests.push(['휴대폰+인터넷 결합 할인 받기',9]);}else if(A[5]===2){L+=0.6;quests.push(['내 결합 할인 상태 확인하기',5]);}}
+ if(A[6]===2){L+=1.5;quests.push(['약정 끝난 렌탈 새 제품으로 바꾸기',14]);}else if(A[6]===3){L+=0.8;quests.push(['렌탈 2개, 총비용 비교해 보기',7]);}
+ if(A[7]===0&&quests.length===0)quests.push(['지금 상태 유지하며 6개월마다 점검하기',3]);
+ if(A[7]===1)quests.unshift(['이사할 때 인터넷·렌탈 한 번에 리셋하기',12]);
+ const lv=Math.max(1,Math.min(99,Math.round(99-L*9)));
+ const unknown=[A[4]===3,A[5]===2].filter(Boolean).length;
+ let k='novice';
+ if(unknown>=2)k='novice';else if(A[7]===1)k='adventurer';else if(A[6]>=2)k='guardian';else if(mvno||A[3]===1&&lv>=60)k='mage';else if(A[5]===0)k='knight';else if(net<=1&&A[2]<=1)k='archer';
+ const t=lv>=80?2:lv>=40?1:0;
+ const won=Math.round(L*10)*1000;
+ const title=lv>=90?'갓생 마스터':lv>=70?'갓생 베테랑':lv>=40?'갓생 모험 중':lv>=20?'갓생 입문':'갓생 튜토리얼';
+ R={k,t,lv,won,title,quests:quests.slice(0,3)};
+ const c=CLS[k];
+ $('#rchar').innerHTML=charSVG(k,t);
+ $('#rlv').innerHTML=`<small>Lv.</small>${lv}`;
+ $('#rtitle').textContent=`${c.e} ${c.n}`;
+ $('#rtier').textContent=`${title} · ${TIER[t].n}`;
+ const col=lv>=70?'var(--hp)':lv>=40?'#F2B33D':'#E5604F';
+ $('#rbar').style.width='0';$('#rbar').style.background=col;setTimeout(()=>$('#rbar').style.width=lv+'%',80);
+ $('#rleak').innerHTML=won?`매달 약 <b>${(won/10000).toFixed(1).replace('.0','')}만원</b>이 새는 중`:`새는 돈이 거의 없어요! 👑`;
+ $('#rdesc').textContent=c.d;
+ $('#rq').innerHTML=R.quests.map(q=>`<div class="q">${q[0]}<span>+${q[1]} Lv</span></div>`).join('');
+ $('#ctaBtn').textContent=PENDING?'상담 오픈 준비 중 (곧 열려요)':'무료로 레벨업 상담받기';
+ $('#ctaBtn').disabled=PENDING;
+ if(shop)$('#ctaTxt').textContent=`${shop}에서 내 결과에 맞는 조합을 무료로 짜 드립니다.`;
+ $('#pbar').style.width='100%';
+ show('s-r');
+}
+
+/* ---------- share card ---------- */
+function toast(m){const t=$('#toast');t.textContent=m;t.style.opacity=1;setTimeout(()=>t.style.opacity=0,1800);}
+async function card(){await document.fonts.ready;const W=1080,H=1350,cv=document.createElement('canvas');cv.width=W;cv.height=H;const x=cv.getContext('2d');
+ const g=x.createLinearGradient(0,0,W,H);g.addColorStop(0,'#1C3A57');g.addColorStop(1,'#3a2f7a');x.fillStyle=g;x.fillRect(0,0,W,H);
+ x.fillStyle='#fff';rr(x,70,90,W-140,H-180,60);x.fill();
+ const img=new Image();img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(charSVG(R.k,R.t));await img.decode();
+ x.drawImage(img,W/2-260,150,520,582);
+ x.textAlign='center';x.fillStyle='#5E6275';x.font="700 40px 'Noto Sans KR'";x.fillText('나의 갓생 직업은',W/2,140);
+ x.fillStyle='#1A1A2E';x.font="900 120px 'Gothic A1'";x.fillText('Lv.'+R.lv,W/2,860);
+ x.font="900 66px 'Gothic A1'";x.fillText(CLS[R.k].n,W/2,950);
+ x.fillStyle='#ECEAF4';rr(x,190,995,W-380,30,15);x.fill();
+ x.fillStyle=R.lv>=70?'#3DBE7A':R.lv>=40?'#F2B33D':'#E5604F';rr(x,190,995,(W-380)*R.lv/100,30,15);x.fill();
+ x.fillStyle='#D2463C';x.font="700 44px 'Noto Sans KR'";x.fillText(R.won?`매달 약 ${(R.won/10000).toFixed(1).replace('.0','')}만원 새는 중`:'새는 돈 거의 없음 👑',W/2,1100);
+ x.fillStyle='#1C3A57';x.font="800 42px 'Noto Sans KR'";x.fillText('너는 무슨 직업, 몇 레벨? 갓생 레벨 테스트',W/2,1190);
+ x.fillStyle='#fff';x.font="700 34px 'Noto Sans KR'";x.fillText('SNP · 세종 생활 플랫폼',W/2,1310);
+ return new Promise(r=>cv.toBlob(r,'image/png'));}
+function rr(x,a,b,w,h,r){x.beginPath();x.moveTo(a+r,b);x.arcTo(a+w,b,a+w,b+h,r);x.arcTo(a+w,b+h,a,b+h,r);x.arcTo(a,b+h,a,b,r);x.arcTo(a,b,a+w,b,r);x.closePath();}
+$('#share').onclick=async()=>{try{const blob=await card();const f=new File([blob],'godsaeng-level.png',{type:'image/png'});
+ if(navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f],title:'갓생 레벨 테스트',text:`나는 Lv.${R.lv} ${CLS[R.k].n}! 너는?`});}
+ else{const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='godsaeng-level.png';a.click();toast('결과 카드를 저장했어요');}}catch(e){if(e.name!=='AbortError')toast('공유가 안 되면 화면을 캡처해 주세요');}};
+$('#copy').onclick=()=>{const u=location.origin+location.pathname+(shop?`?s=${encodeURIComponent(shop)}`:'');navigator.clipboard.writeText(`나는 갓생 Lv.${R.lv} ${CLS[R.k].n}! 너는 몇 레벨? ${u}`).then(()=>toast('링크를 복사했어요'),()=>toast(u));};
+</script>
+</body>
+</html>
