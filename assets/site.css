@@ -200,3 +200,13 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px
 .rc.more{background:#E2F4F5;border-color:#9AD3D7}.rc.more b{color:#137980}
 a.rc:hover{border-color:#1A9AA3}
 @media(max-width:860px){.rgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* SNP 부동산 테마 */
+body.re{--g:#1C3A57;--g2:#12283F;--gl:#2B5A85;--tint:#EEF2F7}
+body.re .hero{background:linear-gradient(180deg,#F2F5F9 0%,#FFFFFF 100%)}
+body.re .hero h1 em{color:#1C3A57;background:linear-gradient(transparent 62%,#F2D58A 62%,#F2D58A 92%,transparent 92%)}
+body.re .eyebrow{background:#E8EEF6;color:#1C3A57}
+body.re .hr .p{color:#1C3A57}
+.logo{display:flex;align-items:center;gap:8px;text-decoration:none}
+.logo .by{font-size:11.5px;color:var(--soft);font-weight:700;white-space:nowrap}
+.top .cta.on{background:var(--g2)}
+@media(max-width:520px){.logo .by{display:none}}

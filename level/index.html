@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>갓생 레벨 테스트 by 아껴봄 · 내 캐릭터와 레벨은?</title>
+<title>갓생 레벨 테스트 by 모아봄 · 내 캐릭터와 레벨은?</title>
 <meta name="description" content="1분, 8문항. 휴대폰·인터넷·렌탈 고정비로 알아보는 나의 갓생 직업과 레벨.">
 <meta property="og:title" content="갓생 레벨 테스트 · 너는 무슨 직업, 몇 레벨?">
 <meta property="og:description" content="1분이면 끝! 내 고정비로 알아보는 갓생 직업과 레벨">
@@ -81,10 +81,10 @@ footer{font-size:11.5px;color:#8A8EA0;text-align:center;padding:0 16px 24px;max-
 </head>
 <body>
 <main class="app">
-<div class="top"><a href="../"><img src="../akbom_horizontal.svg" alt="아껴봄"></a><span id="shopTag">세종 생활 플랫폼</span></div>
+<div class="top"><a href="../"><img src="../moabom_horizontal.svg" alt="모아봄"></a><span id="shopTag">세종 생활 플랫폼</span></div>
 
 <section class="scr on" id="s-intro"><div class="panel intro">
-<span class="badge">아껴봄 · 1분 · 8문항</span>
+<span class="badge">모아봄 · 1분 · 8문항</span>
 <h1><em>갓생</em> 레벨 테스트</h1>
 <p>휴대폰·인터넷·렌탈·구독, 내 고정비로 알아보는<br>나의 갓생 <b>직업</b>과 <b>레벨</b>, 그리고 <b>받을 수 있는 지원금</b>은?</p>
 <div class="parade" id="parade"></div>
@@ -117,11 +117,11 @@ footer{font-size:11.5px;color:#8A8EA0;text-align:center;padding:0 16px 24px;max-
 <p class="note">레벨·절감액·예상 지원금은 응답을 바탕으로 한 참고용 추정치이며, 실제 금액은 상담 시점의 통신사·렌탈사 정책과 요금제·약정 조건에 따라 달라집니다.</p>
 </div></section>
 </main>
-<footer>아껴봄 · 운영 애스앤피 파트너스(SNP Partners) · 대표 박현찬 · 사업자등록번호 287-09-03572 · 통신판매업 2026-세종아름-0342 · 세종특별자치시 아름서1길 13-1, 303호</footer>
+<footer>모아봄 · 운영 애스앤피 파트너스(SNP Partners) · 대표 박현찬 · 사업자등록번호 287-09-03572 · 통신판매업 2026-세종아름-0342 · 세종특별자치시 아름서1길 13-1, 303호</footer>
 <div id="toast" role="status"></div>
 
 <script>
-const PENDING=false; // 상담은 아껴봄 공통 상담 폼으로 연결 (휴대폰만 폼에서 잠금)
+const PENDING=false; // 상담은 모아봄 공통 상담 폼으로 연결 (휴대폰만 폼에서 잠금)
 const $=s=>document.querySelector(s);
 const shop=new URLSearchParams(location.search).get('s');
 if(shop)$('#shopTag').textContent=`${shop} 추천`;
@@ -283,7 +283,7 @@ async function card(){await document.fonts.ready;const W=1080,H=1350,cv=document
  x.fillStyle=R.lv>=70?'#3DBE7A':R.lv>=40?'#F2B33D':'#E5604F';rr(x,190,995,(W-380)*R.lv/100,30,15);x.fill();
  x.fillStyle='#D2463C';x.font="700 44px 'Noto Sans KR'";x.fillText(R.won?`매달 약 ${(R.won/10000).toFixed(1).replace('.0','')}만원 새는 중`:'새는 돈 거의 없음 👑',W/2,1100);
  x.fillStyle='#8A5C1A';x.font="800 42px 'Noto Sans KR'";x.fillText(R.supT?`받을 수 있는 지원금 최대 약 ${man(R.supT)}만원 (예상)`:'너는 무슨 동물, 몇 레벨?',W/2,1172);x.fillStyle='#1F7A4A';x.font="700 34px 'Noto Sans KR'";x.fillText('갓생 레벨 테스트 · 너는 몇 레벨?',W/2,1228);
- x.fillStyle='#fff';x.font="700 34px 'Noto Sans KR'";x.fillText('아껴봄 · 세종 생활 플랫폼',W/2,1310);
+ x.fillStyle='#fff';x.font="700 34px 'Noto Sans KR'";x.fillText('모아봄 · 세종 생활 플랫폼',W/2,1310);
  return new Promise(r=>cv.toBlob(r,'image/png'));}
 function rr(x,a,b,w,h,r){x.beginPath();x.moveTo(a+r,b);x.arcTo(a+w,b,a+w,b+h,r);x.arcTo(a+w,b+h,a,b+h,r);x.arcTo(a,b+h,a,b,r);x.arcTo(a,b,a+w,b,r);x.closePath();}
 $('#share').onclick=async()=>{try{const blob=await card();const f=new File([blob],'godsaeng-level.png',{type:'image/png'});

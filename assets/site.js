@@ -1,4 +1,4 @@
-/* 아껴봄 공통 스크립트: 상담 폼 */
+/* 모아봄 공통 스크립트: 상담 폼 */
 (function(){
   const CFG=window.AKBOM||{};
   const f=document.getElementById('cf');if(!f)return;
@@ -15,7 +15,7 @@
     if(!f.name.value.trim()||!f.tel.value.trim()){err.textContent='이름과 연락처를 입력해 주세요.';return;}
     if(!picks.length){err.textContent='관심 있는 상품을 하나 이상 골라 주세요.';return;}
     if(!f.agree.checked){err.textContent='개인정보 수집·이용 동의(필수)에 체크해 주세요.';return;}
-    const txt=`[아껴봄 상담 신청]\n이름: ${f.name.value.trim()}\n연락처: ${f.tel.value.trim()}\n사는 곳: ${f.area.value.trim()||'-'}\n관심 상품: ${picks.join(', ')}\n희망 시간: ${f.time.value}\n요청사항: ${f.memo.value.trim()||'-'}\n광고 수신: ${f.ad.checked?'동의':'미동의'}${shop?`\n추천 매장: ${shop}`:''}`;
+    const txt=`[모아봄 상담 신청]\n이름: ${f.name.value.trim()}\n연락처: ${f.tel.value.trim()}\n사는 곳: ${f.area.value.trim()||'-'}\n관심 상품: ${picks.join(', ')}\n희망 시간: ${f.time.value}\n요청사항: ${f.memo.value.trim()||'-'}\n광고 수신: ${f.ad.checked?'동의':'미동의'}${shop?`\n추천 매장: ${shop}`:''}`;
     document.getElementById('out').textContent=txt;
     document.getElementById('smsgo').href='sms:01073574855?body='+encodeURIComponent(txt);
     document.getElementById('done').style.display='block';
