@@ -147,6 +147,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid #23394F;padding-top:14px;fon
 </style>
 </head>
 <body>
+<div id="notice" style="background:#C9A44C;color:#13283D;text-align:center;font-weight:700;font-size:14px;padding:8px 16px">이동통신 사전승낙 심사 중입니다 · 개통 상담은 승낙 완료 후 시작합니다</div>
 <header class="top"><div class="wrap">
 <a class="logo" href="#home"><img src="snp_logo.png" alt="SNP Partners" width="98" height="42"></a>
 <div class="tabs"><span class="on">핸드폰</span></div>
@@ -223,15 +224,15 @@ footer .legal{grid-column:1/-1;border-top:1px solid #23394F;padding-top:14px;fon
 <details><summary>정말 이 가격에 개통되나요?</summary><p>시세표는 기준일의 통신사 정책으로 계산한 가격입니다. 정책은 수시로 바뀌므로 상담 시점의 가격을 최종 확인해 드리고, 확인한 조건 그대로 개통합니다.</p></details>
 <details><summary>부가서비스나 요금제 조건이 있나요?</summary><p>모델과 통신사마다 다릅니다. 요금제 구간, 유지 기간, 부가서비스 여부를 상담 때 모두 숨김없이 안내합니다. 조건이 마음에 들지 않으면 진행하지 않으셔도 됩니다.</p></details>
 <details><summary>매장에 가야 하나요?</summary><p>아니요. 전국 어디서든 비대면으로 신청하고, 개통된 단말기는 택배로 받아 보실 수 있습니다.</p></details>
-<details><summary>정식 판매점인가요?</summary><p>SNP Partners는 이동통신사 사전승낙을 받은 판매점입니다. 사업자 정보와 통신판매업 신고번호는 페이지 하단에서 확인하실 수 있습니다.</p></details>
+<details><summary>정식 판매점인가요?</summary><p>SNP Partners는 현재 이동통신 사전승낙 심사를 받고 있으며, 승낙서가 발급되면 승낙번호를 이 페이지에 게시하고 상담을 시작합니다. 사업자 정보와 통신판매업 신고번호는 페이지 하단에서 확인하실 수 있습니다.</p></details>
 </div></section>
 
 <section class="band" id="consult" style="background:#EEF2F7"><div class="wrap fw">
 <div class="side">
 <p class="eyebrow">상담 신청</p>
 <h2>조건만 남겨 주시면 계산해서 연락드려요</h2>
-<ul><li>신청서 단계에서는 결제가 없습니다.</li><li>영업일 기준 1일 이내 연락드립니다.</li><li>신분증 등 서류는 상담 후 안내하는 절차로만 받습니다.</li></ul>
-<div class="call"><a class="btn bn" href="tel:01073574855">전화 010-7357-4855</a><a class="btn bo" href="sms:01073574855">문자 보내기</a></div>
+<ul><li><b>현재 사전승낙 심사 중이라 상담 접수를 잠시 멈춰 두었습니다.</b></li><li>신청서 단계에서는 결제가 없습니다.</li><li>영업일 기준 1일 이내 연락드립니다.</li><li>신분증 등 서류는 상담 후 안내하는 절차로만 받습니다.</li></ul>
+
 </div>
 <form id="cf" novalidate>
 <div class="f2">
@@ -249,7 +250,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid #23394F;padding-top:14px;fon
 <label>요청사항<textarea name="memo" placeholder="예) 인터넷 결합 중이에요, 요금은 7만원 이하로 원해요"></textarea></label>
 <label class="ck"><input type="checkbox" name="agree" required> <span>(필수) 상담을 위한 개인정보 수집·이용에 동의합니다. 수집 항목: 이름, 연락처, 통신사, 희망 기종 / 목적: 휴대폰 개통 상담 / 보유 기간: 상담 종료 후 지체 없이 파기</span></label>
 <label class="ck"><input type="checkbox" name="ad"> <span>(선택) 할인·이벤트 소식 수신에 동의합니다.</span></label>
-<button class="btn bn" type="submit">상담 신청하기</button>
+<button class="btn bn" type="submit" id="sb">상담 신청하기</button>
 <p id="err" role="alert" style="color:var(--red);margin:0;font-size:14px"></p>
 <div class="done" id="done"><b>신청 내용이 준비됐어요.</b> 아래 버튼으로 문자를 보내 주시면 바로 접수됩니다.<pre id="out"></pre><a class="btn bn" id="smsgo" href="#">문자로 보내기</a> <button class="btn bo" type="button" id="copy">복사하기</button> <span id="cmsg" style="font-size:14px"></span></div>
 </form>
@@ -263,12 +264,12 @@ footer .legal{grid-column:1/-1;border-top:1px solid #23394F;padding-top:14px;fon
 <a class="btn bg fab" href="#consult">상담 신청</a>
 
 <script>
-const D={"asof": "2026.11.26 정책", "seungnak": "", "models": [{"n": "갤럭시 S26", "g": "갤럭시 S", "cap": "256GB", "list": 1403600, "p": [[{"k": "선", "price": 603600}, {"k": "선", "price": 603600}], [{"k": "선", "price": 733600}, {"k": "선", "price": 853600}], [{"k": "공", "price": 583600}, {"k": "선", "price": 783600}]]}, {"n": "갤럭시 S26+", "g": "갤럭시 S", "cap": "256GB", "list": 1601600, "p": [[{"k": "공", "price": 1001600}, {"k": "공", "price": 1051600}], [{"k": "선", "price": 1031600}, {"k": "선", "price": 1211600}], [{"k": "선", "price": 791600}, {"k": "선", "price": 1041600}]]}, {"n": "갤럭시 S26 울트라", "g": "갤럭시 S", "cap": "256GB", "list": 1947000, "p": [[{"k": "공", "price": 1247000}, {"k": "선", "price": 1297000}], [{"k": "선", "price": 1377000}, {"k": "선", "price": 1557000}], [{"k": "선", "price": 1137000}, {"k": "선", "price": 1387000}]]}, {"n": "갤럭시 Z 플립8", "g": "폴더블", "cap": "256GB", "list": 1683000, "p": [[{"k": "공", "price": 853000}, {"k": "선", "price": 973000}], [{"k": "선", "price": 1123000}, {"k": "선", "price": 1243000}], [{"k": "공", "price": 1063000}, {"k": "공", "price": 923000}]]}, {"n": "갤럭시 Z 폴드8", "g": "폴더블", "cap": "256GB", "list": 2278100, "p": [[{"k": "공", "price": 1598100}, {"k": "선", "price": 1468100}], [{"k": "선", "price": 1678100}, {"k": "선", "price": 1768100}], [{"k": "공", "price": 1588100}, {"k": "공", "price": 1568100}]]}, {"n": "갤럭시 Z 폴드8 울트라", "g": "폴더블", "cap": "256GB", "list": 2577300, "p": [[{"k": "공", "price": 1747300}, {"k": "선", "price": 1767300}], [{"k": "선", "price": 2017300}, {"k": "선", "price": 2137300}], [{"k": "공", "price": 1957300}, {"k": "공", "price": 1817300}]]}, {"n": "아이폰18 프로", "g": "아이폰", "cap": "256GB", "list": 1990000, "p": [[{"k": "선", "price": 1310000}, {"k": "공", "price": 1510000}], [{"k": "선", "price": 1380000}, {"k": "선", "price": 1530000}], [{"k": "공", "price": 1220000}, {"k": "선", "price": 1500000}]]}, {"n": "아이폰18 프로맥스", "g": "아이폰", "cap": "256GB", "list": 2190000, "p": [[{"k": "선", "price": 1510000}, {"k": "선", "price": 1500000}], [{"k": "선", "price": 1580000}, {"k": "선", "price": 1730000}], [{"k": "공", "price": 1420000}, {"k": "선", "price": 1700000}]]}, {"n": "아이폰 듀오", "g": "아이폰", "cap": "256GB", "list": 3290000, "p": [[{"k": "선", "price": 2820000}, {"k": "선", "price": 3010000}], [{"k": "선", "price": 2910000}, {"k": "선", "price": 2980000}], [{"k": "선", "price": 3000000}, {"k": "선", "price": 3020000}]]}, {"n": "아이폰17", "g": "아이폰", "cap": "256GB", "list": 1287000, "p": [[{"k": "선", "price": 817000}, {"k": "공", "price": 897000}], [{"k": "선", "price": 817000}, {"k": "선", "price": 897000}], [{"k": "공", "price": 607000}, {"k": "선", "price": 987000}]]}, {"n": "아이폰17 프로", "g": "아이폰", "cap": "256GB", "list": 1782000, "p": [[{"k": "선", "price": 1312000}, {"k": "선", "price": 1502000}], [{"k": "선", "price": 1312000}, {"k": "선", "price": 1392000}], [{"k": "공", "price": 1102000}, {"k": "선", "price": 1482000}]]}, {"n": "아이폰17 에어", "g": "아이폰", "cap": "256GB", "list": 1590000, "p": [[{"k": "공", "price": 990000}, {"k": "공", "price": 1000000}], [{"k": "선", "price": 1110000}, {"k": "선", "price": 1170000}], [{"k": "공", "price": 470000}, {"k": "선", "price": 1320000}]]}]};
+const D={"asof": "2026.11.26 정책", "seungnak": "", "pending": true, "models": [{"n": "갤럭시 S26", "g": "갤럭시 S", "cap": "256GB", "list": 1403600, "p": [[{"k": "선", "price": 603600}, {"k": "선", "price": 603600}], [{"k": "선", "price": 733600}, {"k": "선", "price": 853600}], [{"k": "공", "price": 583600}, {"k": "선", "price": 783600}]]}, {"n": "갤럭시 S26+", "g": "갤럭시 S", "cap": "256GB", "list": 1601600, "p": [[{"k": "공", "price": 1001600}, {"k": "공", "price": 1051600}], [{"k": "선", "price": 1031600}, {"k": "선", "price": 1211600}], [{"k": "선", "price": 791600}, {"k": "선", "price": 1041600}]]}, {"n": "갤럭시 S26 울트라", "g": "갤럭시 S", "cap": "256GB", "list": 1947000, "p": [[{"k": "공", "price": 1247000}, {"k": "선", "price": 1297000}], [{"k": "선", "price": 1377000}, {"k": "선", "price": 1557000}], [{"k": "선", "price": 1137000}, {"k": "선", "price": 1387000}]]}, {"n": "갤럭시 Z 플립8", "g": "폴더블", "cap": "256GB", "list": 1683000, "p": [[{"k": "공", "price": 853000}, {"k": "선", "price": 973000}], [{"k": "선", "price": 1123000}, {"k": "선", "price": 1243000}], [{"k": "공", "price": 1063000}, {"k": "공", "price": 923000}]]}, {"n": "갤럭시 Z 폴드8", "g": "폴더블", "cap": "256GB", "list": 2278100, "p": [[{"k": "공", "price": 1598100}, {"k": "선", "price": 1468100}], [{"k": "선", "price": 1678100}, {"k": "선", "price": 1768100}], [{"k": "공", "price": 1588100}, {"k": "공", "price": 1568100}]]}, {"n": "갤럭시 Z 폴드8 울트라", "g": "폴더블", "cap": "256GB", "list": 2577300, "p": [[{"k": "공", "price": 1747300}, {"k": "선", "price": 1767300}], [{"k": "선", "price": 2017300}, {"k": "선", "price": 2137300}], [{"k": "공", "price": 1957300}, {"k": "공", "price": 1817300}]]}, {"n": "아이폰18 프로", "g": "아이폰", "cap": "256GB", "list": 1990000, "p": [[{"k": "선", "price": 1310000}, {"k": "공", "price": 1510000}], [{"k": "선", "price": 1380000}, {"k": "선", "price": 1530000}], [{"k": "공", "price": 1220000}, {"k": "선", "price": 1500000}]]}, {"n": "아이폰18 프로맥스", "g": "아이폰", "cap": "256GB", "list": 2190000, "p": [[{"k": "선", "price": 1510000}, {"k": "선", "price": 1500000}], [{"k": "선", "price": 1580000}, {"k": "선", "price": 1730000}], [{"k": "공", "price": 1420000}, {"k": "선", "price": 1700000}]]}, {"n": "아이폰 듀오", "g": "아이폰", "cap": "256GB", "list": 3290000, "p": [[{"k": "선", "price": 2820000}, {"k": "선", "price": 3010000}], [{"k": "선", "price": 2910000}, {"k": "선", "price": 2980000}], [{"k": "선", "price": 3000000}, {"k": "선", "price": 3020000}]]}, {"n": "아이폰17", "g": "아이폰", "cap": "256GB", "list": 1287000, "p": [[{"k": "선", "price": 817000}, {"k": "공", "price": 897000}], [{"k": "선", "price": 817000}, {"k": "선", "price": 897000}], [{"k": "공", "price": 607000}, {"k": "선", "price": 987000}]]}, {"n": "아이폰17 프로", "g": "아이폰", "cap": "256GB", "list": 1782000, "p": [[{"k": "선", "price": 1312000}, {"k": "선", "price": 1502000}], [{"k": "선", "price": 1312000}, {"k": "선", "price": 1392000}], [{"k": "공", "price": 1102000}, {"k": "선", "price": 1482000}]]}, {"n": "아이폰17 에어", "g": "아이폰", "cap": "256GB", "list": 1590000, "p": [[{"k": "공", "price": 990000}, {"k": "공", "price": 1000000}], [{"k": "선", "price": 1110000}, {"k": "선", "price": 1170000}], [{"k": "공", "price": 470000}, {"k": "선", "price": 1320000}]]}]};
 const $=s=>document.querySelector(s);
 const won=n=>n.toLocaleString('ko-KR');
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 $('#asof').textContent=D.asof;
-$('#sn').innerHTML=D.seungnak?`사전승낙 판매점 · 승낙번호 ${esc(D.seungnak)} · <a href="https://www.ictmarket.or.kr" target="_blank" rel="noopener">사전승낙서 확인</a>`:`이동통신 사전승낙 판매점 · <a href="https://www.ictmarket.or.kr" target="_blank" rel="noopener">사전승낙서 확인</a>`;
+$('#sn').innerHTML=D.pending?`이동통신 사전승낙 심사 중`:D.seungnak?`사전승낙 판매점 · 승낙번호 ${esc(D.seungnak)} · <a href="https://www.ictmarket.or.kr" target="_blank" rel="noopener">사전승낙서 확인</a>`:`이동통신 사전승낙 판매점 · <a href="https://www.ictmarket.or.kr" target="_blank" rel="noopener">사전승낙서 확인</a>`;
 const CARS=['SKT','KT','LG U+'];
 // best 선약 price per model for given type
 function best(m,t){let b=null;m.p.forEach((c,i)=>{const v=c[t];if(v&&v.k==='선'&&(!b||v.price<b.price))b={...v,car:CARS[i]};});return b;}
@@ -294,7 +295,8 @@ document.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{T=+b.dataset.
 $('#q').oninput=draw;draw();
 $('#msel').innerHTML=D.models.map(m=>`<option>${esc(m.n)}</option>`).join('')+'<option>기타 / 추천받고 싶어요</option>';
 document.addEventListener('click',e=>{const a=e.target.closest('[data-m]');if(a)$('#msel').value=a.dataset.m;});
-$('#cf').onsubmit=e=>{e.preventDefault();const f=e.target;$('#err').textContent='';
+if(D.pending){$('#sb').disabled=true;$('#sb').textContent='사전승낙 완료 후 접수 시작';$('#sb').style.opacity='.55';$('#cf').querySelectorAll('input,select,textarea').forEach(x=>x.disabled=true);document.querySelector('.fab').style.display='none';}
+$('#cf').onsubmit=e=>{e.preventDefault();if(D.pending)return;const f=e.target;$('#err').textContent='';
 if(!f.name.value.trim()||!f.tel.value.trim()){$('#err').textContent='이름과 연락처를 입력해 주세요.';return;}
 if(!f.agree.checked){$('#err').textContent='개인정보 수집·이용 동의(필수)에 체크해 주세요.';return;}
 const txt=`[SNP 휴대폰 상담 신청]\n이름: ${f.name.value.trim()}\n연락처: ${f.tel.value.trim()}\n현재 통신사: ${f.car.value}\n희망 기종: ${f.model.value}\n개통 유형: ${f.type.value}\n희망 시간: ${f.time.value}\n요청사항: ${f.memo.value.trim()||'-'}\n광고 수신: ${f.ad.checked?'동의':'미동의'}`;
