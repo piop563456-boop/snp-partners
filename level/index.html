@@ -121,7 +121,7 @@ footer{font-size:11.5px;color:#8A8EA0;text-align:center;padding:0 16px 24px;max-
 <div id="toast" role="status"></div>
 
 <script>
-const PENDING=true; // 사전승낙 심사 중이면 상담 버튼 잠금
+const PENDING=false; // 상담은 아껴봄 공통 상담 폼으로 연결 (휴대폰만 폼에서 잠금)
 const $=s=>document.querySelector(s);
 const shop=new URLSearchParams(location.search).get('s');
 if(shop)$('#shopTag').textContent=`${shop} 추천`;
@@ -289,6 +289,7 @@ function rr(x,a,b,w,h,r){x.beginPath();x.moveTo(a+r,b);x.arcTo(a+w,b,a+w,b+h,r);
 $('#share').onclick=async()=>{try{const blob=await card();const f=new File([blob],'godsaeng-level.png',{type:'image/png'});
  if(navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f],title:'갓생 레벨 테스트',text:`나는 Lv.${R.lv} ${CLS[R.k].n}! 너는?`});}
  else{const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='godsaeng-level.png';a.click();toast('결과 카드를 저장했어요');}}catch(e){if(e.name!=='AbortError')toast('공유가 안 되면 화면을 캡처해 주세요');}};
+$('#ctaBtn').onclick=()=>{location.href='../'+(shop?`?s=${encodeURIComponent(shop)}`:'')+'#consult';};
 $('#copy').onclick=()=>{const u=location.origin+location.pathname+(shop?`?s=${encodeURIComponent(shop)}`:'');navigator.clipboard.writeText(`나는 갓생 Lv.${R.lv} ${CLS[R.k].n}! 너는 몇 레벨? ${u}`).then(()=>toast('링크를 복사했어요'),()=>toast(u));};
 </script>
 </body>
