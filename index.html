@@ -3,269 +3,303 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SNP Partners 정책 파트너</title>
+<meta name="robots" content="noindex, nofollow">
+<title>SNP 휴대폰 시세 · 오늘의 할부원금 | SNP Partners</title>
+<meta name="description" content="통신 3사 번호이동·기기변경 오늘의 휴대폰 시세. 출고가에서 할인을 모두 뺀 할부원금으로 보여 드립니다.">
+<link rel="icon" href="snp_logo.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@500;700;800;900&family=Noto+Sans+KR:wght@400;500;700&display=swap">
 <style>
-/* VOICE occasion: a business website for phone shop owners, confident and plain
-   IDEA the price board a phone shop keeps by the counter, in SNP navy and gold
-   PICTURE a live rate board in the hero, the full rate table below it
-   COLOUR SNP navy #1C3A57 field, gold #C9A44C accent, cream ground
-   TYPE Gothic A1 900 headings + Noto Sans KR text
-   LAYOUT laptop: title left, rate board right on a navy band; phone: stacked */
-:root{color-scheme:light dark;--bg:light-dark(#FFFDF8,#16110E);--ink:light-dark(#1E1915,#F6EEE6);--soft:light-dark(#5E554D,#BFB2A6);--card:light-dark(#FFFFFF,#211914);--line:light-dark(#EADFD3,#3A2C23);--or:#C9A44C;--ord:light-dark(#7E5F16,#E2C47A);--hi:light-dark(#F5EBD2,#3A3222);--navy:#1C3A57;--cream:#FFFDF8}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:#F6F8FB;--ink:#14202E;--soft:#5B6878;--card:#FFFFFF;--line:#E2E8F0;--navy:#1C3A57;--navy2:#12283F;--gold:#C9A44C;--goldd:#8A6A1C;--hi:#FBF4E2;--red:#D2463C}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px;scroll-behavior:smooth}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
 body{margin:0;word-break:keep-all;background:var(--bg);color:var(--ink);font:16px/1.6 'Noto Sans KR',system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:'Gothic A1','Noto Sans KR',sans-serif;line-height:1.15;letter-spacing:-.02em;margin:0;text-wrap:balance}
-h2{font-size:clamp(28px,3.6vw,40px);font-weight:900}
-.band{padding:clamp(40px,5vw,80px) max(5vw,16px)}
-.wrap{max-width:1240px;margin:0 auto}
-.lead{color:var(--soft);font-size:17px;max-width:62ch;margin:12px 0 0}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:12px;font-weight:700;text-decoration:none;border:2px solid transparent;cursor:pointer;font-size:16px;font-family:inherit}
-.btn:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--ord);outline-offset:2px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+h1,h2,h3{font-family:'Gothic A1','Noto Sans KR',sans-serif;line-height:1.2;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(26px,3.4vw,36px);font-weight:900}
+.band{padding:clamp(44px,5.5vw,84px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.eyebrow{color:var(--goldd);font-weight:700;font-size:14px;letter-spacing:.04em;margin:0 0 8px}
+.lead{color:var(--soft);font-size:17px;max-width:60ch;margin:12px 0 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:14px;font-weight:700;text-decoration:none;border:2px solid transparent;cursor:pointer;font-size:16px;font-family:inherit}
+.btn:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.bn{background:var(--navy);color:#fff}.bg{background:var(--gold);color:#13283D}.bo{border-color:var(--navy);color:var(--navy);background:#fff}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+/* header */
+.top{position:sticky;top:0;z-index:9;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:18px;padding:10px max(5vw,16px)}
+.logo img{height:42px;width:auto;display:block}
+.tabs{display:flex;gap:4px;margin-left:8px}
+.tabs span{font-weight:700;font-size:15px;padding:6px 12px;border-radius:999px;color:var(--soft)}
+.tabs span.on{background:var(--navy);color:#fff}
+.nav{display:flex;gap:18px;margin-left:auto;align-items:center}
+.nav a{color:var(--soft);text-decoration:none;font-weight:500;font-size:15px}
+.nav a:hover{color:var(--ink)}
+.nav .btn{min-height:40px;padding:0 16px;font-size:15px;color:#fff}
+@media(max-width:820px){.nav a:not(.btn),.tabs{display:none}}
+
+/* hero */
+.hero{background:linear-gradient(160deg,var(--navy) 0%,var(--navy2) 100%);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(34px,4.3vw,52px);font-weight:900}
+.hero h1 em{font-style:normal;color:#E2C47A}
+.hero p{font-size:18px;color:#D3DDE8;margin:16px 0 0;max-width:36ch}
+.hero .acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.hero .bo{background:transparent;border-color:#fff;color:#fff}
+.stamp{display:inline-flex;gap:8px;align-items:center;margin-top:22px;font-size:14px;color:#AFC0D2}
+.stamp b{color:#fff}
+.board{background:#fff;color:var(--ink);border-radius:24px;padding:22px;box-shadow:0 20px 0 -8px var(--gold)}
+.board h3{font-size:19px;display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
+.board h3 span{font:500 13px 'Noto Sans KR',sans-serif;color:var(--soft)}
+.hl{display:grid;gap:8px;margin-top:14px}
+.hr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:center;border:1px solid var(--line);border-radius:14px;padding:12px 14px;text-decoration:none;color:inherit}
+.hr:hover{border-color:var(--navy)}
+.hr .m{font-weight:700}
+.hr .s{grid-column:1;font-size:13px;color:var(--soft)}
+.hr .p{grid-row:1/3;grid-column:2;text-align:right;font:900 26px 'Gothic A1',sans-serif;letter-spacing:-.02em;color:var(--navy)}
+.hr .p small{font-size:14px;font-weight:700;margin-left:2px}
+.hr .p del{display:block;font:500 12px 'Noto Sans KR',sans-serif;color:var(--soft)}
+.board .note{font-size:12.5px;color:var(--soft);margin:12px 0 0}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* deals */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin-top:26px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.card .g{font-size:13px;font-weight:700;color:var(--goldd)}
+.card h3{font-size:21px}
+.card .row{display:flex;justify-content:space-between;font-size:14px;color:var(--soft)}
+.card .row b{color:var(--ink);font-weight:500}
+.card .row.dc b{color:var(--red);font-weight:700}
+.card .fin{border-top:1px dashed var(--line);margin-top:4px;padding-top:10px;display:flex;justify-content:space-between;align-items:baseline}
+.card .fin span{font-weight:700}
+.card .fin b{font:900 28px 'Gothic A1',sans-serif;color:var(--navy);letter-spacing:-.02em}
+.card .meta{font-size:12.5px;color:var(--soft)}
+.card .btn{min-height:44px;margin-top:6px}
+.chip{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--hi);color:var(--goldd)}
+
+/* table */
+.ctl{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:24px}
+.seg{display:inline-flex;background:#fff;border:1px solid var(--line);border-radius:12px;padding:4px}
+.seg button{border:0;background:transparent;font:700 15px 'Noto Sans KR',sans-serif;padding:8px 16px;border-radius:9px;cursor:pointer;color:var(--soft)}
+.seg button[aria-pressed=true]{background:var(--navy);color:#fff}
+.ctl input{flex:1;min-width:200px;height:46px;border:1px solid var(--line);border-radius:12px;padding:0 14px;font:16px 'Noto Sans KR',sans-serif;background:#fff}
+.tw{overflow-x:auto;margin-top:14px;background:#fff;border:1px solid var(--line);border-radius:18px}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:15px}
+th,td{padding:12px 14px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+th{background:#F1F4F8;font-size:13px;color:var(--soft);font-weight:700}
+td.m,th.m{text-align:left;position:sticky;left:0;background:inherit}
+tbody tr{background:#fff}
+td.m b{display:block}td.m small{color:var(--soft)}
+td .v{font-weight:700}
+td.best{background:var(--hi)}td.best .v{color:var(--navy)}
+td .t{display:block;font-size:12px;color:var(--soft);font-weight:500}
+td.na{color:#A3AEBB;font-size:13px}
+.tnote{font-size:13px;color:var(--soft);margin:10px 0 0}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:26px;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px}
+.step::before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--navy);color:#fff;font:900 16px 'Gothic A1',sans-serif;margin-bottom:12px}
+.step h3{font-size:19px}.step p{color:var(--soft);margin:8px 0 0;font-size:15px}
+@media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr)}}
+
+/* plans */
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:26px}
+.pl{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px}
+.pl h3{font-size:20px}.pl p{color:var(--soft);margin:8px 0 0}
+.pl ul{margin:12px 0 0;padding-left:18px;color:var(--soft);font-size:15px}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+
+/* one person */
+.solo{background:var(--navy);color:#fff}
+.solo .lead{color:#C9D5E2}
+.solo .steps .step{background:#1E3A55;border-color:#2C4C6B}
+.solo .step p{color:#C9D5E2}
+.solo .step::before{background:var(--gold);color:#13283D}
+
+/* faq */
+details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin-top:10px}
+summary{font-weight:700;cursor:pointer}
+details p{color:var(--soft);margin:10px 0 0}
+
+/* form */
+.fw{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(20px,4vw,56px);align-items:start}
+form{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px;display:grid;gap:14px}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label{font-weight:700;font-size:14px;display:grid;gap:6px}
+input,select,textarea{font:16px 'Noto Sans KR',sans-serif;border:1px solid var(--line);border-radius:12px;padding:12px;background:#fff;color:var(--ink);width:100%}
+textarea{min-height:90px;resize:vertical}
+.ck{display:flex;gap:8px;align-items:flex-start;font-weight:500;font-size:14px;color:var(--soft)}
+.ck input{width:20px;height:20px;margin-top:2px;flex:none}
+.done{display:none;background:var(--hi);border-radius:16px;padding:16px}
+.done pre{white-space:pre-wrap;font:14px/1.6 'Noto Sans KR',sans-serif;background:#fff;border-radius:10px;padding:12px;margin:10px 0}
+.side ul{padding-left:18px;color:var(--soft)}
+.side .call{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+@media(max-width:820px){.fw{grid-template-columns:minmax(0,1fr)}.f2{grid-template-columns:minmax(0,1fr)}}
+
+footer{background:#0F2135;color:#AFC0D2;font-size:13.5px}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:24px}
+footer b{color:#fff;font:900 19px 'Gothic A1',sans-serif}
+footer p{margin:5px 0}
+footer a{color:#E2C47A}
+footer .legal{grid-column:1/-1;border-top:1px solid #23394F;padding-top:14px;font-size:12.5px;color:#8597AA}
+@media(max-width:720px){footer .wrap{grid-template-columns:minmax(0,1fr)}}
+.fab{position:fixed;right:16px;bottom:16px;z-index:8;box-shadow:0 8px 24px rgba(0,0,0,.2)}
 </style>
 </head>
 <body>
-
-<style>
-.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.top .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);flex-wrap:wrap}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font:900 20px 'Gothic A1',sans-serif}
-.logo img{height:46px;width:auto;display:block;background:light-dark(transparent,#FFFDF8);border-radius:8px;padding:light-dark(0,4px 8px)}
-.nav{display:flex;gap:4px 18px;flex-wrap:wrap;margin-left:auto;align-items:center}
-.nav a{color:var(--soft);text-decoration:none;font-weight:500;font-size:15px;padding:8px 0}
-.nav a:hover{color:var(--ink)}
-.nav .btn{background:var(--navy);color:#FFFDF8;min-height:40px;padding:0 16px;font-size:15px}
-@media(max-width:720px){.nav a:not(.btn){display:none}}
-</style>
 <header class="top"><div class="wrap">
-<a class="logo" href="#home"><img src="snp_logo.png" alt="SNP Partners" width="107" height="46"></a>
-<nav class="nav" aria-label="주요 메뉴"><a href="#rates">단가표</a><a href="#services">서비스</a><a href="#flow">진행 방식</a><a href="#terms">차감 기준</a><a class="btn" href="#join">파트너 신청</a></nav>
+<a class="logo" href="#home"><img src="snp_logo.png" alt="SNP Partners" width="98" height="42"></a>
+<div class="tabs"><span class="on">핸드폰</span></div>
+<nav class="nav" aria-label="주요 메뉴"><a href="#price">오늘의 시세</a><a href="#how">구매 방법</a><a href="#plan">요금제 안내</a><a href="#faq">자주 묻는 질문</a><a class="btn bn" href="#consult">상담 신청</a></nav>
 </div></header>
 
-<style>
-.hero{background:var(--navy);color:#FFFDF8}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
-.hero h1{font-size:clamp(34px,4.6vw,54px);font-weight:900;color:#FFFDF8}
-.hero p{font-size:18px;margin:16px 0 0;max-width:34ch;color:#D5DEE8}
-.hero .acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
-.hero .b1{background:var(--or);color:#13283D}
-.hero .b2{border-color:#FFFDF8;color:#FFFDF8;background:transparent}
-.facts{display:flex;gap:10px 26px;flex-wrap:wrap;margin-top:28px;font-weight:700;font-size:15px}
-.facts b{font:900 26px 'Gothic A1',sans-serif;display:block;letter-spacing:-.02em}
-.board{background:#12283F;color:var(--cream);border-radius:22px;padding:22px;box-shadow:0 18px 0 -8px #C9A44C}
-.board h3{font-size:18px;display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
-.board h3 span{font:500 13px 'Noto Sans KR',sans-serif;color:#AEBBCB}
-.rows{display:grid;gap:8px;margin-top:16px}
-.r{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:12px;background:#1E3A55;border-radius:12px;padding:12px 14px}
-.r .m{font-weight:700}
-.r .c{font-size:13px;color:#AEBBCB;white-space:nowrap}
-.r .p{font:900 28px 'Gothic A1',sans-serif;color:#E2C47A;white-space:nowrap;letter-spacing:-.02em}
-.r .p small{font-size:14px;color:#AEBBCB;margin-left:2px}
-.board .note{font-size:13px;color:#AEBBCB;margin:12px 0 0}
-@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
-</style>
 <section class="band hero" id="home"><div class="wrap">
 <div>
-<h1>세종·충청 판매점을 위한 통신 3사 정책 파트너</h1>
-<p>9개 코드 정책을 매일 비교해 가장 높은 단가를 찾아 드립니다. 홍보물 제작까지 함께합니다.</p>
-<div class="acts"><a class="btn b1" href="#rates">이번 주 단가 보기</a><a class="btn b2" href="#join">파트너 신청</a></div>
-<div class="facts"><div><b>3사</b>SK · KT · LG</div><div><b>9개</b>코드 매일 비교</div><div><b>당일</b>즉개통 코드</div></div>
+<h1>오늘의 휴대폰 시세,<br><em>할부원금</em>으로 바로 보세요</h1>
+<p>통신 3사 번호이동·기기변경 가격을 매일 비교합니다. 출고가에서 할인을 모두 뺀 금액이라 따로 계산할 필요가 없어요.</p>
+<div class="acts"><a class="btn bg" href="#price">전체 시세 보기</a><a class="btn bo" href="#consult">상담 신청</a></div>
+<div class="stamp">시세 기준일 <b id="asof"></b> · 전국 택배 개통</div>
 </div>
-<div class="board" aria-label="이번 주 최대 단가">
-<h3>이번 주 최대 단가 <span>11/26~28 정책 · 만원</span></h3>
-<div class="rows" id="hot"></div>
-<p class="note">번호이동·최고 요금제 기준 최대값. 부가서비스·추가지원금 차감 전.</p>
-</div>
-</div></section>
-
-<style>
-.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:24px 0 14px;align-items:center}
-.tab{min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:700 15px 'Noto Sans KR',sans-serif;cursor:pointer}
-.tab[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.find{margin-left:auto;min-height:44px;border:2px solid var(--line);border-radius:12px;padding:0 14px;font-size:16px;background:var(--card);color:var(--ink);width:min(260px,100%)}
-.tblw{overflow-x:auto;border:1px solid var(--line);border-radius:16px;background:var(--card)}
-table{border-collapse:collapse;width:100%;font-size:15px}
-th,td{padding:10px 8px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
-th{font-size:13px;color:var(--soft);font-weight:700;background:color-mix(in srgb,var(--line) 35%,var(--card))}
-th.car{font-size:15px;color:var(--ink);text-align:center;border-left:2px solid var(--line)}
-td.m,th.m{text-align:left;padding-left:16px;font-weight:700;position:sticky;left:0;background:var(--card)}
-th.m{background:color-mix(in srgb,var(--line) 35%,var(--card))}
-td.cl,th.cl{border-left:2px solid var(--line)}
-tr.g td{background:color-mix(in srgb,var(--or) 14%,var(--card));color:var(--ord);font-weight:800;text-align:left;padding-left:16px;font-size:14px}
-td.v{font-variant-numeric:tabular-nums;font-weight:700}
-td.v i{font-style:normal;font-size:12px;color:var(--soft);margin-left:3px;font-weight:500}
-td.na{color:color-mix(in srgb,var(--soft) 55%,transparent);font-weight:400}
-td.best{background:var(--hi);color:var(--ord)}
-td.best::before{content:"최고 ";font-size:11px;font-weight:700}
-.legend{font-size:14px;color:var(--soft);margin:12px 0 0}
-</style>
-<section class="band" id="rates"><div class="wrap">
-<h2>모델별 단가표</h2>
-<p class="lead">같은 통신사의 여러 코드 중 가장 높은 단가만 보여 드립니다. 칸마다 공은 공시지원금, 선은 선택약정 개통 기준입니다.</p>
-<div class="tabs" role="tablist" aria-label="단가표 구분">
-<button class="tab" role="tab" id="t-prem" aria-selected="true">프리미엄</button>
-<button class="tab" role="tab" id="t-low" aria-selected="false">중저가·키즈·효도폰</button>
-<input class="find" id="find" type="search" placeholder="모델 검색 (예: 아이폰17)" aria-label="모델 검색">
-</div>
-<div class="tblw"><table id="tbl"></table></div>
-<p class="legend" id="legend"></p>
-</div></section>
-
-<style>
-.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px;margin-top:28px}
-.sv{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
-.sv svg{width:44px;height:44px}
-.sv h3{font-size:20px;margin:14px 0 8px}
-.sv p{margin:0;color:var(--soft);font-size:15px}
-</style>
-<section class="band" id="services" style="background:color-mix(in srgb,var(--or) 8%,var(--bg))"><div class="wrap">
-<h2>단가표만 드리지 않습니다</h2>
-<p class="lead">재고 없이 개통하고, 홍보는 맡기세요. 판매점 혼자 하기 어려운 일을 함께합니다.</p>
-<div class="svc">
-<div class="sv"><svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#1C3A57"/><path d="M12 30V20M19 30V14M26 30V22M33 30V17" stroke="#E2C47A" stroke-width="4" stroke-linecap="round"/></svg><h3>3사 9개 코드 정책 비교</h3><p>매일 바뀌는 정책을 한 장으로 정리해 단톡방에 올립니다. 모델마다 가장 높은 코드를 바로 고르세요.</p></div>
-<div class="sv"><svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#1C3A57"/><rect x="11" y="12" width="22" height="16" rx="3" fill="none" stroke="#E2C47A" stroke-width="3.5"/><path d="M15 33h14" stroke="#E2C47A" stroke-width="3.5" stroke-linecap="round"/></svg><h3>시세표·당근 홍보물 제작</h3><p>사장님 매장 이름으로 시세표 이미지와 당근 소식 문구를 만들어 드립니다. 조건까지 적어 신고 걱정을 줄입니다.</p></div>
-<div class="sv"><svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#1C3A57"/><circle cx="17" cy="18" r="5" fill="none" stroke="#E2C47A" stroke-width="3.5"/><circle cx="29" cy="18" r="5" fill="none" stroke="#E2C47A" stroke-width="3.5"/><path d="M9 33c1-5 5-7 8-7s7 2 8 7M21 33c1-5 5-7 8-7s7 2 8 7" fill="none" stroke="#E2C47A" stroke-width="3.5" stroke-linecap="round"/></svg><h3>임직원 특판 제휴</h3><p>지역 기업·단체와 임직원 휴대폰 혜택 제휴를 맺습니다. 회사 비용 없이 직원 복지가 하나 늘어납니다.</p></div>
-<div class="sv"><svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#1C3A57"/><path d="M12 20l10-8 10 8v12H12z" fill="none" stroke="#E2C47A" stroke-width="3.5" stroke-linejoin="round"/><path d="M19 32v-6h6v6" stroke="#E2C47A" stroke-width="3.5"/></svg><h3>인터넷·TV 결합 정책</h3><p>휴대폰과 함께 받는 결합 정책을 같이 드립니다. 단말 배송이 없어 바로 진행할 수 있습니다.</p></div>
+<div class="board">
+<h3>오늘의 특가 <span>번호이동 · 할부원금</span></h3>
+<div class="hl" id="hot"></div>
+<p class="note">선택약정(요금 25% 할인) 기준. 요금제·유지 조건은 상담 시 안내합니다.</p>
 </div>
 </div></section>
 
-<style>
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px;margin-top:28px;counter-reset:s}
-.st{border-top:4px solid var(--or);padding-top:16px}
-.st b{font:900 34px 'Gothic A1',sans-serif;color:var(--ord);display:block;letter-spacing:-.02em}
-.st h3{font-size:19px;margin:6px 0}
-.st p{margin:0;color:var(--soft);font-size:15px}
-.priv{margin-top:26px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;font-size:15px}
-</style>
-<section class="band" id="flow"><div class="wrap">
-<h2>지금 하시던 방식 그대로입니다</h2>
+<section class="band" id="deals"><div class="wrap">
+<p class="eyebrow">오늘의 특가</p>
+<h2>많이 찾는 모델, 가장 좋은 조건</h2>
+<p class="lead">모델마다 통신 3사 중 가장 낮은 할부원금을 골랐습니다. 계산 과정을 그대로 보여 드려요.</p>
+<div class="cards" id="cards"></div>
+</div></section>
+
+<section class="band" id="price" style="background:#EEF2F7"><div class="wrap">
+<p class="eyebrow">오늘의 시세</p>
+<h2>통신 3사 할부원금 한눈에</h2>
+<div class="ctl">
+<div class="seg" role="group" aria-label="개통 유형"><button type="button" data-t="0" aria-pressed="true">번호이동</button><button type="button" data-t="1" aria-pressed="false">기기변경</button></div>
+<input type="search" id="q" placeholder="모델 검색 (예: 폴드, 아이폰)" aria-label="모델 검색">
+</div>
+<div class="tw"><table id="tbl"></table></div>
+<p class="tnote">금액은 원 단위 할부원금입니다. 노란 칸이 그 모델의 최저가예요. "상담"은 공통지원금을 받는 조건이 더 유리한 경우라 맞춤 계산이 필요합니다. 출고가·지원금은 통신사 사정에 따라 바뀔 수 있어요.</p>
+</div></section>
+
+<section class="band" id="how"><div class="wrap">
+<p class="eyebrow">구매 방법</p>
+<h2>세 단계면 끝나요</h2>
 <div class="steps">
-<div class="st"><b>1</b><h3>정책 확인</h3><p>단톡방에서 오늘 단가와 차감 기준을 확인합니다.</p></div>
-<div class="st"><b>2</b><h3>접수</h3><p>정책처로 직접 접수하고 추천인에 SNP를 입력합니다.</p></div>
-<div class="st"><b>3</b><h3>개통·발송</h3><p>제휴 정책처에서 개통하고 단말을 택배로 보냅니다.</p></div>
-<div class="st"><b>4</b><h3>정산</h3><p>건별 정산 내역을 함께 확인합니다.</p></div>
+<div class="step"><h3>시세 보고 고르기</h3><p>오늘의 시세에서 원하는 모델과 통신사를 고르세요. 할부원금이 바로 보입니다.</p></div>
+<div class="step"><h3>내 조건으로 비교</h3><p>지금 쓰는 통신사, 요금, 결합 여부를 알려 주시면 더 싼 조합을 찾아 드려요.</p></div>
+<div class="step"><h3>상담 받고 고르기</h3><p>조건을 다 확인한 뒤에 결정하세요. 신청서 단계에서는 결제가 없습니다.</p></div>
 </div>
-<p class="priv">고객 서류는 판매점이 정책처로 직접 보냅니다. SNP Partners는 고객 개인정보를 받지 않습니다.</p>
 </div></section>
 
-<style>
-.terms{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(20px,4vw,48px);align-items:start}
-.tt{width:100%}
-.tt td,.tt th{text-align:left;white-space:normal}
-.tt td:first-child{font-weight:700;width:34%}
-@media(max-width:820px){.terms{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band" id="terms" style="background:color-mix(in srgb,var(--or) 8%,var(--bg))"><div class="wrap terms">
-<div><h2>차감 기준, 미리 다 보여 드립니다</h2><p class="lead">정산서를 받고서야 아는 차감이 없도록 코드별 기준을 매일 공유합니다. 아래는 11월 정책 기준 요약입니다.</p></div>
-<div class="tblw"><table class="tt stack">
-<thead><tr><th>항목</th><th>범위</th><th>비고</th></tr></thead>
-<tbody>
-<tr><td>부가서비스 미유치</td><td>건당 -1만 ~ -8만원</td><td>통신사·코드별 상이</td></tr>
-<tr><td>추가지원금 미입력</td><td>-3만 ~ -20만원</td><td>접수 금액과 실제 금액이 같아야 개통</td></tr>
-<tr><td>요금제 유지</td><td>약 3~4개월</td><td>미유지 시 환수</td></tr>
-<tr><td>회선 유지</td><td>약 6개월</td><td>미유지 시 환수</td></tr>
-</tbody></table></div>
+<section class="band" id="plan" style="background:#EEF2F7"><div class="wrap">
+<p class="eyebrow">요금제는 쓰는 만큼만</p>
+<h2>공통지원금 vs 선택약정</h2>
+<div class="two">
+<div class="pl"><h3>공통지원금</h3><p>기기값을 먼저 크게 낮추는 방식입니다.</p><ul><li>할부원금이 바로 줄어들어요</li><li>요금 할인은 없어요</li><li>단기간 고가 요금제 조건이 붙는 경우가 많아요</li></ul></div>
+<div class="pl"><h3>선택약정 <span class="chip">시세표 기준</span></h3><p>매달 요금을 25% 할인받는 방식입니다.</p><ul><li>24개월 동안 매달 요금 25% 할인</li><li>요금제가 높을수록 총 할인액이 커져요</li><li>시세표 가격은 이 방식 기준입니다</li></ul></div>
+</div>
+<p class="tnote">어떤 방식이 2년 총비용으로 더 싼지, 상담 때 둘 다 계산해서 비교해 드립니다.</p>
 </div></section>
 
-<style>
-.join{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:start}
-.join ul{padding-left:20px;color:var(--soft);margin:16px 0 0}
-.join li{margin:6px 0}
-form{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;display:grid;gap:14px}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
-label{display:grid;gap:6px;font-weight:700;font-size:15px}
-input,select,textarea{font:16px 'Noto Sans KR',sans-serif;min-height:46px;border:2px solid var(--line);border-radius:10px;padding:8px 12px;background:var(--bg);color:var(--ink);width:100%}
-textarea{min-height:90px;resize:vertical}
-.chk{display:flex;gap:8px;align-items:center;font-weight:500}
-.chk input{width:20px;min-height:20px}
-form .btn{background:var(--navy);color:#FFFDF8}
-.done{display:none;background:var(--hi);border-radius:14px;padding:16px;font-size:15px}
-.done pre{white-space:pre-wrap;font:14px/1.6 'Noto Sans KR',sans-serif;margin:10px 0;background:var(--card);padding:12px;border-radius:10px}
-.done .btn{background:var(--ink);color:var(--bg);min-height:44px}
-@media(max-width:820px){.join{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:500px){.two{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band" id="join"><div class="wrap join">
-<div>
-<h2>비교용으로 한 건만 넣어보세요</h2>
-<p class="lead">지금 거래처는 그대로 두셔도 됩니다. 단가가 높은 모델만 넣어 보시고 정산까지 직접 확인하세요.</p>
-<ul><li>사전승낙서를 보유한 판매점만 참여할 수 있습니다.</li><li>신청 후 정책 단톡방에 초대해 드립니다.</li><li>홍보물 제작은 첫 거래 매장부터 지원합니다.</li><li>바로 문의: <a href="tel:01073574855" style="color:var(--ord);font-weight:700">010-7357-4855</a></li></ul>
+<section class="band solo"><div class="wrap">
+<p class="eyebrow" style="color:#E2C47A">개통까지 한 사람이</p>
+<h2>신청부터 개통까지 한 담당자가 끝까지</h2>
+<p class="lead">중간에 사람이 바뀌어서 조건이 달라지는 일이 없도록, 처음 상담한 담당자가 개통까지 챙깁니다.</p>
+<div class="steps">
+<div class="step"><h3>신청서 접수</h3><p>아래 상담 신청을 남기거나 전화·문자를 주세요.</p></div>
+<div class="step"><h3>영업일 1일 이내 연락</h3><p>조건과 2년 총비용을 정리해서 연락드립니다.</p></div>
+<div class="step"><h3>조건 확인 후 개통</h3><p>동의하신 조건 그대로 개통하고 단말기는 택배로 보내 드립니다.</p></div>
 </div>
-<form id="f" novalidate>
-<div class="two"><label for="shop">매장명<input id="shop" required autocomplete="organization"></label><label for="name">대표자·담당자<input id="name" required autocomplete="name"></label></div>
-<div class="two"><label for="tel">연락처<input id="tel" type="tel" required autocomplete="tel" inputmode="tel"></label><label for="area">지역<select id="area"><option>세종</option><option>조치원</option><option>청주·오송</option><option>대전</option><option>충남</option><option>기타</option></select></label></div>
-<label for="pre">사전승낙서<select id="pre"><option>보유</option><option>신청 중</option><option>미보유</option></select></label>
-<fieldset style="border:0;padding:0;margin:0;display:grid;gap:8px"><legend style="font-weight:700;font-size:15px;margin-bottom:6px">관심 서비스</legend>
-<label class="chk"><input type="checkbox" id="s1" value="정책 비교" checked>정책 비교·단톡방</label>
-<label class="chk"><input type="checkbox" id="s2" value="홍보물 제작">시세표·당근 홍보물</label>
-<label class="chk"><input type="checkbox" id="s3" value="인터넷·TV 결합">인터넷·TV 결합</label></fieldset>
-<label for="msg">문의 내용<textarea id="msg" placeholder="주력 모델, 월 개통 건수 등"></textarea></label>
-<label class="chk"><input type="checkbox" id="agree" required>상담을 위한 연락처 수집·이용에 동의합니다</label>
-<p id="err" style="color:var(--ord);margin:0;font-size:14px" role="alert"></p>
-<button class="btn" type="submit">신청 내용 만들기</button>
-<div class="done" id="done"><b>신청 내용이 준비됐습니다.</b> 아래 내용을 복사해 010-7357-4855로 문자나 카톡을 보내 주세요.<pre id="out"></pre><button class="btn" type="button" id="copy">복사하기</button> <span id="cmsg" style="font-size:14px"></span></div>
+</div></section>
+
+<section class="band" id="faq"><div class="wrap">
+<p class="eyebrow">자주 묻는 질문</p>
+<h2>궁금한 점</h2>
+<details><summary>할부원금이 뭔가요?</summary><p>출고가에서 공통지원금과 추가 할인을 모두 뺀, 실제로 할부로 내는 기기값입니다. 여기에 할부이자와 매달 요금은 따로 붙습니다.</p></details>
+<details><summary>정말 이 가격에 개통되나요?</summary><p>시세표는 기준일의 통신사 정책으로 계산한 가격입니다. 정책은 수시로 바뀌므로 상담 시점의 가격을 최종 확인해 드리고, 확인한 조건 그대로 개통합니다.</p></details>
+<details><summary>부가서비스나 요금제 조건이 있나요?</summary><p>모델과 통신사마다 다릅니다. 요금제 구간, 유지 기간, 부가서비스 여부를 상담 때 모두 숨김없이 안내합니다. 조건이 마음에 들지 않으면 진행하지 않으셔도 됩니다.</p></details>
+<details><summary>매장에 가야 하나요?</summary><p>아니요. 전국 어디서든 비대면으로 신청하고, 개통된 단말기는 택배로 받아 보실 수 있습니다.</p></details>
+<details><summary>정식 판매점인가요?</summary><p>SNP Partners는 이동통신사 사전승낙을 받은 판매점입니다. 사업자 정보와 통신판매업 신고번호는 페이지 하단에서 확인하실 수 있습니다.</p></details>
+</div></section>
+
+<section class="band" id="consult" style="background:#EEF2F7"><div class="wrap fw">
+<div class="side">
+<p class="eyebrow">상담 신청</p>
+<h2>조건만 남겨 주시면 계산해서 연락드려요</h2>
+<ul><li>신청서 단계에서는 결제가 없습니다.</li><li>영업일 기준 1일 이내 연락드립니다.</li><li>신분증 등 서류는 상담 후 안내하는 절차로만 받습니다.</li></ul>
+<div class="call"><a class="btn bn" href="tel:01073574855">전화 010-7357-4855</a><a class="btn bo" href="sms:01073574855">문자 보내기</a></div>
+</div>
+<form id="cf" novalidate>
+<div class="f2">
+<label>이름<input name="name" required autocomplete="name"></label>
+<label>연락처<input name="tel" required inputmode="tel" autocomplete="tel" placeholder="010-0000-0000"></label>
+</div>
+<div class="f2">
+<label>현재 통신사<select name="car"><option>SKT</option><option>KT</option><option>LG U+</option><option>알뜰폰</option></select></label>
+<label>희망 기종<select name="model" id="msel"></select></label>
+</div>
+<div class="f2">
+<label>개통 유형<select name="type"><option>번호이동</option><option>기기변경</option><option>신규</option></select></label>
+<label>상담 희망 시간<select name="time"><option>언제든</option><option>오전</option><option>오후</option><option>저녁</option></select></label>
+</div>
+<label>요청사항<textarea name="memo" placeholder="예) 인터넷 결합 중이에요, 요금은 7만원 이하로 원해요"></textarea></label>
+<label class="ck"><input type="checkbox" name="agree" required> <span>(필수) 상담을 위한 개인정보 수집·이용에 동의합니다. 수집 항목: 이름, 연락처, 통신사, 희망 기종 / 목적: 휴대폰 개통 상담 / 보유 기간: 상담 종료 후 지체 없이 파기</span></label>
+<label class="ck"><input type="checkbox" name="ad"> <span>(선택) 할인·이벤트 소식 수신에 동의합니다.</span></label>
+<button class="btn bn" type="submit">상담 신청하기</button>
+<p id="err" role="alert" style="color:var(--red);margin:0;font-size:14px"></p>
+<div class="done" id="done"><b>신청 내용이 준비됐어요.</b> 아래 버튼으로 문자를 보내 주시면 바로 접수됩니다.<pre id="out"></pre><a class="btn bn" id="smsgo" href="#">문자로 보내기</a> <button class="btn bo" type="button" id="copy">복사하기</button> <span id="cmsg" style="font-size:14px"></span></div>
 </form>
 </div></section>
 
-<style>
-footer{background:var(--navy);color:#D5DEE8;font-size:14px}
-footer .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:24px}
-footer b{color:var(--cream);font:900 20px 'Gothic A1',sans-serif}
-footer p{margin:6px 0}
-@media(max-width:720px){footer .wrap{grid-template-columns:minmax(0,1fr)}}
-</style>
 <footer class="band"><div class="wrap">
-<div><b>SNP Partners</b><p>대표자전화 <a href="tel:01073574855" style="color:#FFFDF8;font-weight:700">010-7357-4855</a></p><p>세종특별자치시 아름서1길 13-1, 303호(아름동, 마드리드R)</p><p>SNP Partners는 이동통신 판매점이 아닌 정책·영업 파트너입니다. 고객 접수와 개통은 사전승낙을 받은 제휴 정책처에서 진행합니다. 표시된 단가는 판매점이 받는 정책 단가(리베이트)의 최대값이며 고객 판매가가 아닙니다.</p></div>
-<div class="biz"><p>상호: 애스앤피 파트너스(SNP Partners) · 대표자: 박현찬</p><p>사업자등록번호: 287-09-03572 · 통신판매업 신고번호: 2026-세종아름-0342</p><p>업태: 도매 및 소매업 · 종목: 전자상거래 소매업</p><p>주소: 세종특별자치시 아름서1길 13-1, 303호(아름동, 마드리드R)</p><p>개인정보 보호책임자: 박현찬 · 대표자전화: 010-7357-4855</p><p>© 2026 SNP Partners</p></div>
+<div><b>SNP Partners</b><p>휴대폰 상담 <a href="tel:01073574855">010-7357-4855</a></p><p>세종특별자치시 아름서1길 13-1, 303호(아름동, 마드리드R)</p><p id="sn"></p></div>
+<div><p>상호: 애스앤피 파트너스(SNP Partners) · 대표자: 박현찬</p><p>사업자등록번호: 287-09-03572 · 통신판매업 신고번호: 2026-세종아름-0342</p><p>업태: 도매 및 소매업 · 종목: 전자상거래 소매업</p><p>개인정보 보호책임자: 박현찬 · 대표자전화: 010-7357-4855</p><p><a href="partner/">판매점 파트너 전용</a></p></div>
+<p class="legal">시세표의 할부원금은 기준일 통신사 정책과 출고가로 계산한 금액이며 정책 변경에 따라 달라질 수 있습니다. 선택약정 기준 가격이며 요금제 구간·유지 기간·부가서비스 조건은 상담 시 개별 안내합니다. 할부이자와 월 요금은 별도입니다. © 2026 SNP Partners</p>
 </div></footer>
+<a class="btn bg fab" href="#consult">상담 신청</a>
 
 <script>
-{
-const D={"prem": [{"g": "갤럭시 S", "n": "S26", "SK": [[95, "선"], [95, "선"]], "KT": [[82, "선"], [70, "선"]], "LG": [[97, "공"], [77, "선"]]}, {"g": "갤럭시 S", "n": "S26+", "SK": [[75, "공"], [70, "공"]], "KT": [[72, "선"], [54, "선"]], "LG": [[96, "선"], [71, "선"]]}, {"g": "갤럭시 S", "n": "S26 울트라", "SK": [[85, "공"], [80, "선"]], "KT": [[72, "선"], [54, "선"]], "LG": [[96, "선"], [71, "선"]]}, {"g": "갤럭시 S", "n": "S25", "SK": [[64, "선"], [66, "선"]], "KT": [[81, "선"], [69, "선"]], "LG": [[54, "선"], [75, "선"]]}, {"g": "갤럭시 S", "n": "S25 엣지", "SK": [[88, "선"], [69, "선"]], "KT": [[81, "선"], [78, "선"]], "LG": [[86, "선"], [78, "선"]]}, {"g": "갤럭시 S", "n": "S25 울트라", "SK": [[96, "선"], [36, "선"]], "KT": [null, null], "LG": [[52, "공"], [67, "선"]]}, {"g": "갤럭시 S", "n": "S741", "SK": [[50, "공"], [44, "선"]], "KT": [[44, "선"], [44, "선"]], "LG": [[78, "공"], [45, "선"]]}, {"g": "폴더블", "n": "플립8", "SK": [[98, "공"], [86, "선"]], "KT": [[71, "선"], [59, "선"]], "LG": [[77, "공"], [91, "공"]]}, {"g": "폴더블", "n": "폴드8 와이드", "SK": [[83, "공"], [96, "선"]], "KT": [[75, "선"], [66, "선"]], "LG": [[84, "공"], [86, "공"]]}, {"g": "폴더블", "n": "폴드8 울트라", "SK": [[98, "공"], [96, "선"]], "KT": [[71, "선"], [59, "선"]], "LG": [[77, "공"], [91, "공"]]}, {"g": "폴더블", "n": "F966", "SK": [[41, "선"], [29, "선"]], "KT": [[59, "선"], [56, "선"]], "LG": [[112, "공"], [101, "공"]]}, {"g": "폴더블", "n": "F766", "SK": [null, null], "KT": [null, null], "LG": [[49, "공"], [39, "공"]]}, {"g": "폴더블", "n": "F761", "SK": [[58, "선"], [68, "선"]], "KT": [null, null], "LG": [null, null]}, {"g": "아이폰", "n": "아이폰18 프로", "SK": [[83, "선"], [63, "공"]], "KT": [[76, "선"], [61, "선"]], "LG": [[92, "공"], [64, "선"]]}, {"g": "아이폰", "n": "아이폰18 프로맥스", "SK": [[83, "선"], [84, "선"]], "KT": [[76, "선"], [61, "선"]], "LG": [[92, "공"], [64, "선"]]}, {"g": "아이폰", "n": "아이폰 듀오", "SK": [[62, "선"], [43, "선"]], "KT": [[53, "선"], [46, "선"]], "LG": [[44, "선"], [42, "선"]]}, {"g": "아이폰", "n": "아이폰17", "SK": [[62, "선"], [54, "공"]], "KT": [[62, "선"], [54, "선"]], "LG": [[83, "공"], [45, "선"]]}, {"g": "아이폰", "n": "아이폰17 에어", "SK": [[75, "공"], [74, "공"]], "KT": [[63, "선"], [57, "선"]], "LG": [[127, "공"], [42, "선"]]}, {"g": "아이폰", "n": "아이폰17 프로", "SK": [[62, "선"], [43, "선"]], "KT": [[62, "선"], [54, "선"]], "LG": [[83, "공"], [45, "선"]]}, {"g": "아이폰", "n": "아이폰17 프로맥스", "SK": [[57, "선"], [43, "선"]], "KT": [[62, "선"], [54, "선"]], "LG": [[83, "공"], [42, "선"]]}, {"g": "아이폰", "n": "아이폰17e", "SK": [[66, "공"], [44, "선"]], "KT": [null, null], "LG": [[46, "선"], [45, "선"]]}, {"g": "아이폰", "n": "아이폰16", "SK": [[71, "선"], [55, "선"]], "KT": [null, null], "LG": [[109, "공"], [53, "선"]]}, {"g": "아이폰", "n": "아이폰16 프로", "SK": [[66, "선"], [52, "선"]], "KT": [null, null], "LG": [[100, "공"], [47, "선"]]}, {"g": "아이폰", "n": "아이폰16e", "SK": [[71, "공"], [57, "선"]], "KT": [null, null], "LG": [[76, "공"], [64, "선"]]}], "low": [{"g": "중저가", "n": "A175", "SK": [[59, "선"], null, [60, "선"]], "KT": [[40, "선"], [45, "선"], [50, "선"]], "LG": [[48, "선"], [34, "선"], [31, "선"]]}, {"g": "중저가", "n": "A185", "SK": [[47, "선"], null, [50, "선"]], "KT": [[46, "선"], [41, "선"], [46, "선"]], "LG": [[32, "선"], [30, "선"], [20, "선"]]}, {"g": "중저가", "n": "A176", "SK": [null, null, null], "KT": [null, null, null], "LG": [[67, "선"], [36, "선"], [31, "선"]]}, {"g": "중저가", "n": "A376", "SK": [[28, "선"], null, null], "KT": [[42, "선"], [49, "선"], [57, "선"]], "LG": [null, null, null]}, {"g": "중저가", "n": "A276", "SK": [null, null, null], "KT": [[42, "선"], [49, "선"], [57, "선"]], "LG": [null, null, null]}, {"g": "중저가", "n": "A576", "SK": [[45, "선"], null, [22, "선"]], "KT": [null, null, null], "LG": [null, null, null]}, {"g": "중저가", "n": "M176", "SK": [[51, "선"], [36, "공"], [58, "선"]], "KT": [null, null, null], "LG": [null, null, null]}, {"g": "중저가", "n": "M366", "SK": [null, null, null], "KT": [[51, "선"], [43, "선"], [56, "선"]], "LG": [null, null, null]}, {"g": "중저가", "n": "M140", "SK": [[39, "선"], null, [46, "선"]], "KT": [null, null, null], "LG": [[34, "선"], [25, "선"], [31, "선"]]}, {"g": "중저가", "n": "M130", "SK": [null, null, null], "KT": [[49, "선"], [24, "선"], [49, "선"]], "LG": [null, null, null]}, {"g": "중저가", "n": "M150S", "SK": [null, null, [34, "선"]], "KT": [null, null, null], "LG": [null, null, null]}]};
-const CARS=['SK','KT','LG'];
+const D={"asof": "2026.11.26 정책", "seungnak": "", "models": [{"n": "갤럭시 S26", "g": "갤럭시 S", "cap": "256GB", "list": 1403600, "p": [[{"k": "선", "price": 603600}, {"k": "선", "price": 603600}], [{"k": "선", "price": 733600}, {"k": "선", "price": 853600}], [{"k": "공", "price": 583600}, {"k": "선", "price": 783600}]]}, {"n": "갤럭시 S26+", "g": "갤럭시 S", "cap": "256GB", "list": 1601600, "p": [[{"k": "공", "price": 1001600}, {"k": "공", "price": 1051600}], [{"k": "선", "price": 1031600}, {"k": "선", "price": 1211600}], [{"k": "선", "price": 791600}, {"k": "선", "price": 1041600}]]}, {"n": "갤럭시 S26 울트라", "g": "갤럭시 S", "cap": "256GB", "list": 1947000, "p": [[{"k": "공", "price": 1247000}, {"k": "선", "price": 1297000}], [{"k": "선", "price": 1377000}, {"k": "선", "price": 1557000}], [{"k": "선", "price": 1137000}, {"k": "선", "price": 1387000}]]}, {"n": "갤럭시 Z 플립8", "g": "폴더블", "cap": "256GB", "list": 1683000, "p": [[{"k": "공", "price": 853000}, {"k": "선", "price": 973000}], [{"k": "선", "price": 1123000}, {"k": "선", "price": 1243000}], [{"k": "공", "price": 1063000}, {"k": "공", "price": 923000}]]}, {"n": "갤럭시 Z 폴드8", "g": "폴더블", "cap": "256GB", "list": 2278100, "p": [[{"k": "공", "price": 1598100}, {"k": "선", "price": 1468100}], [{"k": "선", "price": 1678100}, {"k": "선", "price": 1768100}], [{"k": "공", "price": 1588100}, {"k": "공", "price": 1568100}]]}, {"n": "갤럭시 Z 폴드8 울트라", "g": "폴더블", "cap": "256GB", "list": 2577300, "p": [[{"k": "공", "price": 1747300}, {"k": "선", "price": 1767300}], [{"k": "선", "price": 2017300}, {"k": "선", "price": 2137300}], [{"k": "공", "price": 1957300}, {"k": "공", "price": 1817300}]]}, {"n": "아이폰18 프로", "g": "아이폰", "cap": "256GB", "list": 1990000, "p": [[{"k": "선", "price": 1310000}, {"k": "공", "price": 1510000}], [{"k": "선", "price": 1380000}, {"k": "선", "price": 1530000}], [{"k": "공", "price": 1220000}, {"k": "선", "price": 1500000}]]}, {"n": "아이폰18 프로맥스", "g": "아이폰", "cap": "256GB", "list": 2190000, "p": [[{"k": "선", "price": 1510000}, {"k": "선", "price": 1500000}], [{"k": "선", "price": 1580000}, {"k": "선", "price": 1730000}], [{"k": "공", "price": 1420000}, {"k": "선", "price": 1700000}]]}, {"n": "아이폰 듀오", "g": "아이폰", "cap": "256GB", "list": 3290000, "p": [[{"k": "선", "price": 2820000}, {"k": "선", "price": 3010000}], [{"k": "선", "price": 2910000}, {"k": "선", "price": 2980000}], [{"k": "선", "price": 3000000}, {"k": "선", "price": 3020000}]]}, {"n": "아이폰17", "g": "아이폰", "cap": "256GB", "list": 1287000, "p": [[{"k": "선", "price": 817000}, {"k": "공", "price": 897000}], [{"k": "선", "price": 817000}, {"k": "선", "price": 897000}], [{"k": "공", "price": 607000}, {"k": "선", "price": 987000}]]}, {"n": "아이폰17 프로", "g": "아이폰", "cap": "256GB", "list": 1782000, "p": [[{"k": "선", "price": 1312000}, {"k": "선", "price": 1502000}], [{"k": "선", "price": 1312000}, {"k": "선", "price": 1392000}], [{"k": "공", "price": 1102000}, {"k": "선", "price": 1482000}]]}, {"n": "아이폰17 에어", "g": "아이폰", "cap": "256GB", "list": 1590000, "p": [[{"k": "공", "price": 990000}, {"k": "공", "price": 1000000}], [{"k": "선", "price": 1110000}, {"k": "선", "price": 1170000}], [{"k": "공", "price": 470000}, {"k": "선", "price": 1320000}]]}]};
 const $=s=>document.querySelector(s);
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const hot=[['아이폰17 에어','LG',127],['폴더블8 (플립·폴드)','SK',98],['갤럭시 S26','LG',97],['아이폰18 프로','LG',92],['인터넷 + TV 결합','LG',125]];
-$('#hot').innerHTML=hot.map(([m,c,p])=>`<div class="r"><span class="m">${esc(m)}</span><span class="c">${c}</span><span class="p">${p}<small>만원</small></span></div>`).join('');
-let mode='prem';
-const render=()=>{
-  const low=mode==='low';
-  const types=low?['번이','기변','신규']:['번호이동','기기변경'];
-  const q=$('#find').value.trim().toLowerCase().replace(/\s/g,'');
-  const rows=(low?D.low:D.prem).filter(r=>!q||r.n.toLowerCase().replace(/\s/g,'').includes(q));
-  let h=`<thead><tr><th class="m" rowspan="2">모델</th>${CARS.map(c=>`<th class="car" colspan="${types.length}">${c}</th>`).join('')}</tr><tr>${CARS.map(()=>types.map((t,i)=>`<th class="${i===0?'cl':''}">${t}</th>`).join('')).join('')}</tr></thead><tbody>`;
-  let g='';
-  for(const r of rows){
-    if(!low&&r.g!==g){g=r.g;h+=`<tr class="g"><td colspan="${1+CARS.length*types.length}">${esc(g)}</td></tr>`;}
-    const best=types.map((_,i)=>{const vs=CARS.map(c=>r[c][i]).filter(Boolean);return vs.length>1?Math.max(...vs.map(v=>v[0])):null;});
-    h+=`<tr><td class="m">${esc(r.n)}</td>`;
-    for(const c of CARS)types.forEach((_,i)=>{const v=r[c][i];const cl=i===0?' cl':'';h+=v?`<td class="v${cl}${v[0]===best[i]?' best':''}">${v[0]}<i>${v[1]}</i></td>`:`<td class="v na${cl}">-</td>`;});
-    h+='</tr>';
-  }
-  if(!rows.length)h+=`<tr><td class="m" colspan="${1+CARS.length*types.length}">검색한 모델이 없습니다. 단톡방에서 전 모델 정책을 확인해 주세요.</td></tr>`;
-  $('#tbl').innerHTML=h+'</tbody>';
-  $('#legend').textContent=low?'요금제 구간과 상관없이 가장 높은 값입니다. 단위 만원, 11/26~28 정책 기준, 차감 전.':'SK 베스트109 · KT 초이스130 · LG 플러스플랜115 기준. 단위 만원, 11/26~28 정책 기준, 차감 전. 최고 = 같은 모델·유형에서 통신사끼리 비교해 가장 높은 단가.';
-};
-const setMode=m=>{mode=m;$('#t-prem').setAttribute('aria-selected',m==='prem');$('#t-low').setAttribute('aria-selected',m==='low');render();};
-$('#t-prem').addEventListener('click',()=>setMode('prem'));
-$('#t-low').addEventListener('click',()=>setMode('low'));
-$('#find').addEventListener('input',render);
-render();
-$('#f').addEventListener('submit',e=>{
-  e.preventDefault();
-  const v=id=>$('#'+id).value.trim();
-  if(!v('shop')||!v('name')||!v('tel')){$('#err').textContent='매장명, 담당자, 연락처를 입력해 주세요.';return;}
-  if(!$('#agree').checked){$('#err').textContent='연락처 수집·이용에 동의해 주세요.';return;}
-  $('#err').textContent='';
-  const svc=['s1','s2','s3'].filter(id=>$('#'+id).checked).map(id=>$('#'+id).value).join(', ')||'없음';
-  $('#out').textContent=`[SNP Partners 파트너 신청]\n매장명: ${v('shop')}\n담당자: ${v('name')}\n연락처: ${v('tel')}\n지역: ${v('area')}\n사전승낙서: ${v('pre')}\n관심 서비스: ${svc}\n문의: ${v('msg')||'-'}`;
-  $('#done').style.display='block';
-});
-$('#copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('#out').textContent);$('#cmsg').textContent='복사했습니다.';}catch(_){$('#cmsg').textContent='복사가 막혀 있습니다. 위 내용을 길게 눌러 복사해 주세요.';}});
-}
+const won=n=>n.toLocaleString('ko-KR');
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+$('#asof').textContent=D.asof;
+$('#sn').innerHTML=D.seungnak?`사전승낙 판매점 · 승낙번호 ${esc(D.seungnak)} · <a href="https://www.ictmarket.or.kr" target="_blank" rel="noopener">사전승낙서 확인</a>`:`이동통신 사전승낙 판매점 · <a href="https://www.ictmarket.or.kr" target="_blank" rel="noopener">사전승낙서 확인</a>`;
+const CARS=['SKT','KT','LG U+'];
+// best 선약 price per model for given type
+function best(m,t){let b=null;m.p.forEach((c,i)=>{const v=c[t];if(v&&v.k==='선'&&(!b||v.price<b.price))b={...v,car:CARS[i]};});return b;}
+const hot=D.models.map(m=>({m,b:best(m,0)})).filter(x=>x.b).sort((a,b)=>(a.b.price/a.m.list)-(b.b.price/b.m.list)).slice(0,5);
+$('#hot').innerHTML=hot.map(({m,b})=>`<a class="hr" href="#price"><span class="m">${esc(m.n)}</span><span class="s">${b.car} · 번호이동</span><span class="p"><del>${won(m.list)}원</del>${won(b.price)}<small>원</small></span></a>`).join('');
+$('#cards').innerHTML=D.models.map(m=>{let b=best(m,0),t='번호이동';const b1=best(m,1);if(!b||(b1&&b1.price<b.price)){b=b1;t='기기변경';}if(!b)return'';
+return `<article class="card"><span class="g">${esc(m.g)} · ${b.car} ${t}</span><h3>${esc(m.n)}</h3>
+<div class="row"><span>출고가</span><b>${won(m.list)}원</b></div>
+<div class="row dc"><span>추가 할인</span><b>-${won(m.list-b.price)}원</b></div>
+<div class="fin"><span>할부원금</span><b>${won(b.price)}원</b></div>
+<p class="meta">선택약정 25% 요금할인 별도 · ${esc(m.cap)}</p>
+<a class="btn bo" href="#consult" data-m="${esc(m.n)}">이 조건으로 상담</a></article>`}).join('');
+let T=0;
+function draw(){const q=$('#q').value.trim().toLowerCase();
+let h=`<thead><tr><th class="m">모델</th><th>출고가</th>${CARS.map(c=>`<th>${c}</th>`).join('')}</tr></thead><tbody>`;
+D.models.filter(m=>!q||(m.n+m.g).toLowerCase().includes(q)).forEach(m=>{const b=best(m,T);
+h+=`<tr><td class="m"><b>${esc(m.n)}</b><small>${esc(m.cap)}</small></td><td>${won(m.list)}</td>`+m.p.map((c,i)=>{const v=c[T];
+if(!v)return`<td class="na">-</td>`;
+if(v.k!=='선')return`<td><span class="v">상담</span><span class="t">공통지원 유리</span></td>`;
+const on=b&&b.car===CARS[i]&&b.price===v.price;return`<td class="${on?'best':''}"><span class="v">${won(v.price)}</span><span class="t">선택약정</span></td>`}).join('')+`</tr>`});
+$('#tbl').innerHTML=h+'</tbody>';}
+document.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{T=+b.dataset.t;document.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b));draw();});
+$('#q').oninput=draw;draw();
+$('#msel').innerHTML=D.models.map(m=>`<option>${esc(m.n)}</option>`).join('')+'<option>기타 / 추천받고 싶어요</option>';
+document.addEventListener('click',e=>{const a=e.target.closest('[data-m]');if(a)$('#msel').value=a.dataset.m;});
+$('#cf').onsubmit=e=>{e.preventDefault();const f=e.target;$('#err').textContent='';
+if(!f.name.value.trim()||!f.tel.value.trim()){$('#err').textContent='이름과 연락처를 입력해 주세요.';return;}
+if(!f.agree.checked){$('#err').textContent='개인정보 수집·이용 동의(필수)에 체크해 주세요.';return;}
+const txt=`[SNP 휴대폰 상담 신청]\n이름: ${f.name.value.trim()}\n연락처: ${f.tel.value.trim()}\n현재 통신사: ${f.car.value}\n희망 기종: ${f.model.value}\n개통 유형: ${f.type.value}\n희망 시간: ${f.time.value}\n요청사항: ${f.memo.value.trim()||'-'}\n광고 수신: ${f.ad.checked?'동의':'미동의'}`;
+$('#out').textContent=txt;$('#smsgo').href='sms:01073574855?body='+encodeURIComponent(txt);$('#done').style.display='block';};
+$('#copy').onclick=()=>navigator.clipboard.writeText($('#out').textContent).then(()=>$('#cmsg').textContent='복사됐어요',()=>$('#cmsg').textContent='길게 눌러 복사해 주세요');
 </script>
 </body>
 </html>
