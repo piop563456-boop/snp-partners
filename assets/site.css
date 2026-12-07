@@ -210,3 +210,11 @@ body.re .hr .p{color:#1C3A57}
 .logo .by{font-size:11.5px;color:var(--soft);font-weight:700;white-space:nowrap}
 .top .cta.on{background:var(--g2)}
 @media(max-width:520px){.logo .by{display:none}}
+/* 단말 사진 */
+.pimg{display:grid;place-items:center;background:#F6F8F7;border-radius:14px;height:180px;margin-bottom:4px}
+.pimg img{max-height:166px;width:auto;max-width:100%;object-fit:contain}
+.sw{display:flex;gap:6px;justify-content:center;margin-bottom:2px}
+.sw button{width:18px;height:18px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px var(--line);cursor:pointer;padding:0}
+.sw button.on{box-shadow:0 0 0 2px var(--g)}
+.sw button[title="화이트"]{background:#F1F1EF}.sw button[title="바이올렛"]{background:#4B4A86}.sw button[title="블랙"]{background:#25262A}.sw button[title="스카이블루"]{background:#B9D3E6}
+td.m .th{width:34px;height:auto;float:left;margin-right:10px}
