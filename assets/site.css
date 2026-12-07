@@ -211,7 +211,7 @@ body.re .hr .p{color:#1C3A57}
 .top .cta.on{background:var(--g2)}
 @media(max-width:520px){.logo .by{display:none}}
 /* 단말 사진 */
-.pimg{display:grid;place-items:center;background:#F6F8F7;border-radius:14px;height:180px;margin-bottom:4px}
+.pimg{display:grid;place-items:center;background:#fff;border:1px solid #EEF1F4;border-radius:14px;height:180px;margin-bottom:4px}
 .pimg img{max-height:166px;width:auto;max-width:100%;object-fit:contain}
 .sw{display:flex;gap:6px;justify-content:center;margin-bottom:2px}
 .sw button{width:18px;height:18px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px var(--line);cursor:pointer;padding:0}
