@@ -1,0 +1,39 @@
+/* SNP Partners — clean blue theme (overrides site.css / mall.css) */
+body.re{--g:#1E56C8;--g2:#1746A8;--gl:#3B73DB;--tint:#F1F5FC;--line:#E6EAF0;--ink:#111827;--soft:#5B6472;--hi:#EAF1FD;--gold:#1E56C8;--goldd:#1E56C8;background:#fff}
+body.re .notice{background:#F1F5FC;color:#1E3A73;border-bottom:1px solid #E1E8F5;font-weight:600}
+body.re .top{background:rgba(255,255,255,.97)}
+body.re .logo img{height:38px;width:auto}
+body.re .nav a{font-weight:600}
+body.re .nav a.on{color:var(--g);background:transparent;box-shadow:inset 0 -2px 0 var(--g);border-radius:0}
+body.re .top .cta{border-radius:10px}
+body.re .btn{border-radius:12px;font-weight:700}
+body.re .bg{background:var(--g);color:#fff}
+body.re .bo{border:1px solid #D5DBE5;color:var(--ink);background:#fff}
+body.re .bo:hover{border-color:var(--g);color:var(--g)}
+body.re .hero{background:#fff;border-bottom:1px solid var(--line)}
+body.re .hero h1{font-weight:800;letter-spacing:-.02em}
+body.re .hero h1 em{color:var(--g);background:none;padding:0}
+body.re .eyebrow{background:none;color:var(--g);padding:0;font-size:14px;font-weight:700}
+body.re .pl{background:#F3F5F8;color:#374151;font-weight:600}
+body.re .board{border-radius:20px;box-shadow:0 8px 28px rgba(17,24,39,.06);border-top:1px solid var(--line)}
+body.re .board::before{display:none}
+body.re .hr{border-radius:12px}
+body.re .hr .p{color:var(--ink)}
+body.re .tint{background:#F7F9FC}
+body.re .card{border-radius:18px;box-shadow:none;border:1px solid var(--line)}
+body.re .card:hover{border-color:#C9D6EE;box-shadow:0 6px 20px rgba(30,86,200,.08)}
+body.re .card .g{color:var(--g)}
+body.re .fin b{color:var(--ink)}
+body.re td.best{background:#EAF1FD}
+body.re td.best .v{color:var(--g)}
+body.re .chip{background:#EAF1FD;color:var(--g)}
+body.re .callout{background:#F1F5FC;border-left-color:var(--g)}
+body.re .box{border-radius:16px}
+body.re .box.rec{border:1.5px solid var(--g)}
+body.re .ncar .nm{margin:14px 0 0;padding-top:12px;border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
+body.re .ncar .nm b{color:var(--g)}
+body.re .calcbox{border-color:var(--g)}
+body.re .sw button.on{box-shadow:0 0 0 2px #fff,0 0 0 4px var(--g)}
+body.re footer{background:#F7F9FC}
+body.re .btn:focus-visible,body.re a:focus-visible,body.re button:focus-visible,body.re input:focus-visible,body.re select:focus-visible,body.re textarea:focus-visible{outline:3px solid #9DBBF2;outline-offset:2px}
+body.re .top .cta,body.re .top .cta.on{background:var(--g);color:#fff}body.re .top .cta:hover{background:var(--g2)}
